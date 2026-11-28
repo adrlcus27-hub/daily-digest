@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-11-28",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
+        "resume": "L'ancien directeur de cabinet de Marine Le Pen a été chargé de coordonner le programme présidentiel du parti d'extrême droite pour 2027. Il est suspecté d'avoir été le destinataire d'informations conf",
+        "lien": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 28 Nov 2026 15:34:56 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Présidentielle 2027 : Raphaël Glucksmann \"soutiendra\" François Hollande s'il se \"présente en recours\", assure le porte-parole des députés socialistes",
+        "resume": "\"Les deux hommes seront ensemble pour porter le programme de la gauche démocratique et républicaine, l'un derrière l'autre en fonction de celui qui sera le plus haut dans les sondages\", a affirmé same",
+        "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 28 Nov 2026 14:27:04 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Incidents lors d'OM-Levski Sofia : l'entraîneur Bruno Genesio condamne \"les violences\" et pointe les \"provocations inadmissibles\" de supporters bulgares",
+        "resume": "Pour le coach phocéen, le comportement de certains supporters bulgares \"n'a pas sa place dans une enceinte de foot, comme dans la vie de tous jours\".",
+        "lien": "https://www.franceinfo.fr/sports/foot/ligue-europa/incidents-lors-d-om-levski-sofia-l-entraineur-bruno-genesio-condamne-les-violences-et-pointe-les-provocations-inadmissibles-de-supporters-bulgares_8304726.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 28 Nov 2026 15:25:28 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Manifestations : les deux cortèges parisiens, en désaccord sur la loi intégrale contre les violences sexistes et sexuelles, se sont élancés",
+        "resume": "L'un des cortèges, à l'initiative du collectif féministe #NousToutes, est parti de la place de la République jusqu'à Nation. L'autre, organisé par des associations et syndicats réunis au sein du colle",
+        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 28 Nov 2026 15:14:31 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Je ne comprenais pas ce qu'était la Syrie\" : le fils d'Emilie König raconte au tribunal l'absence de sa mère partie rejoindre l'Etat Islamique",
+        "resume": "Le fils aîné d'Emilie König avait 8 ans quand sa mère est partie en Syrie. Devenu adulte, il a raconté à la barre l'absence de celle qui est jugée devant la cour d'assises spéciale de Paris. Elle est ",
+        "lien": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/je-ne-comprenais-pas-ce-qu-etait-la-syrie-a-la-barre-le-fils-d-emilie-konig-raconte-l-absence-de-sa-mere-partie-rejoindre-l-etat-islamique-3457532.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 28 Nov 2026 15:51:54 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Ukraine : Melania Trump coordonne le retour de neuf enfants",
+        "resume": "Neuf enfants ont retrouvé leur famille dans le nord de l'Ukraine. Certains d'entre eux n'avaient pas vu leurs proches depuis des années. Ces retrouvailles ont été coordonnées par la Première dame amér",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-ukraine-melania-trump-coordonne-le-retour-de-neuf-enfants",
+        "date": "Sat, 28 Nov 2026 14:04:09 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Charlie Hebdo, paix au Proche-Orient... Plantu revient sur ses plus célèbres dessins d'actualité",
+        "resume": "Le célèbre dessinateur Plantu était l'invité de notre émission \"Avec Judith\". Au cours de sa carrière, il a posé son regard sur de nombreux événements d'actualité, comme le conflit israélo-palestinien",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261128-charlie-hebdo-paix-au-proche-orient-plantu-revient-sur-ses-plus-c%C3%A9l%C3%A8bres-dessins-d-actualit%C3%A9",
+        "date": "Sat, 28 Nov 2026 13:19:04 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Ligue 1 : Brest bat le Paris FC et grimpe sur le podium",
+        "resume": "Grâce à un but du défenseur ivoirien Luck Zogbé, le Stade brestois s'offre une belle victoire face au Paris FC et grimpe sur le podium. Le PFC reste dauphin du PSG sur un podium inédit. Aujourd'hui, l",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261128-ligue-1-brest-bat-le-paris-fc-et-grimpe-sur-le-podium",
+        "date": "Sat, 28 Nov 2026 12:30:24 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
+        "note": 7.733,
+        "affiche": "https://image.tmdb.org/t/p/w300/2crlvf4VsSQORysk1A8o2jBUduI.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 6.9,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "Ghost Soldier",
+        "date_sortie": "2026-11-04",
+        "synopsis": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, ",
+        "note": 8.684,
+        "affiche": "https://image.tmdb.org/t/p/w300/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"
+      },
+      {
+        "titre": "Wicker",
+        "date_sortie": "2026-10-21",
+        "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle dé",
+        "note": 7.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"
+      },
+      {
+        "titre": "Ramayana : L'avènement d'une légende",
+        "date_sortie": "2026-11-06",
+        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
+        "note": 7.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
+        "artiste": "Fritz Reiner",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Electric Fantasy",
+        "artiste": "Pierre Schott",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Thunk",
+        "artiste": "Jim Moginie",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 2",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Through Lines",
+        "artiste": "Skye Peterson",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Elmer Food Beat + In Coach",
+        "date_debut": "2026-11-28T19:30:00+00:00",
+        "lieu": "Le Chabada",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-01T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Journée technique valorisation de la laine de mouton (49)",
+        "date_debut": "2026-12-02T09:00:00+00:00",
+        "lieu": "Chambre d'agriculture Pays de la Loire (siège social), Angers (49)",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-04T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Concert de Noël",
+        "date_debut": "2026-12-06T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Sous un coin de parapluie",
+        "date_debut": "2026-11-28",
+        "lieu": "Médiathèque Ormédo - Orvault",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Les Brunchs ALF 44",
+        "date_debut": "2026-11-28",
+        "lieu": "Centre socioculturel Le Grand B",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-11-28",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Santa Santa : contre-marché de Noël de l'Agronaute",
+        "date_debut": "2026-11-28",
+        "lieu": "Agronaute (L') - Ferme urbaine",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Les vitrines de Noël",
+        "date_debut": "2026-11-28",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "news": [
       {
@@ -2344,184 +2543,6 @@
         "titre": "CHERS PARENTS",
         "date_debut": "2026-11-15",
         "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Microsoft annonce le rétablissement total de ses services après la panne mondiale survenue jeudi",
-        "resume": "Un incident survenu sur les logiciels du géant de l'informatique ont paralysé pendant plus de 24 heures les communications en ligne de nombreuses entreprises, administrations et particuliers à travers",
-        "lien": "https://www.franceinfo.fr/internet/panne-informatique-mondiale/microsoft-annonce-le-retablissement-total-de-ses-services-apres-la-panne-mondiale-survenue-jeudi_8282405.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 14 Nov 2026 12:40:27 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Panne du système de communication, centaines de milliers de passagers touchés… Ce que l'on sait de la suspension massive et rarissime des vols aux Etats-Unis",
-        "resume": "Les avions ont été cloués au sol pendant plusieurs heures vendredi. La faute, selon les autorités, à un système de communication vétuste, qui utilise encore des disquettes pour des informations crucia",
-        "lien": "https://www.franceinfo.fr/monde/usa/panne-du-systeme-de-communication-centaines-de-milliers-de-passagers-touches-ce-que-l-on-sait-de-la-suspension-massive-et-rarissime-des-vols-aux-etats-unis_8282207.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 14 Nov 2026 12:58:12 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Interdictions de manifestations, couvre-feux, parcours hors des centres-villes… Comment les préfets multiplient les mesures administratives en amont des mobilisations",
-        "resume": "Depuis le 1er octobre, 219 arrêtés concernant le mouvement lycéen ou les manifestations contre la vie chère ont été pris par la préfecture de police de Paris, d'après le décompte de franceinfo.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/interdictions-de-manifestations-couvre-feux-parcours-hors-des-centres-villes-comment-les-prefets-multiplient-les-mesures-administratives-en-amont-des-mobilisations_8274263.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 14 Nov 2026 13:03:26 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : Raphaël Glucksmann dit vouloir \"augmenter les salaires\" et \"rendre du pouvoir d'achat aux Français\"",
-        "resume": "Le candidat de gauche s'est rendu au salon du Made in France à Paris samedi.",
-        "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-raphael-glucksmann-et-teddy-riner-attendus-au-salon-du-made-in-france_8282213.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 14 Nov 2026 11:37:35 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Violences du 17 octobre : jusqu'à 500 millions d'euros de dégâts estimés par des assureurs",
-        "resume": "Le président du conseil d'administration de Covéa (maison mère de la MAAF, MMA et la GMF) juge, sur France Inter, \"très élevé\" le chiffre avancé par CCI France, qui évalue pour sa part les dégâts à 1,",
-        "lien": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/violences-du-17-octobre-jusqu-a-500-millions-d-euros-de-degats-estimes-par-les-assureurs_8282438.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 14 Nov 2026 13:02:41 +0100"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.766,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.249,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.754,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.898,
-        "affiche": "https://image.tmdb.org/t/p/w300/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg"
-      },
-      {
-        "titre": "Clayface",
-        "date_sortie": "2026-10-21",
-        "synopsis": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre",
-        "note": 7.403,
-        "affiche": "https://image.tmdb.org/t/p/w300/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Semaine de l'industrie : SCANIA PRODUCTION ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-16T09:30:00+00:00",
-        "lieu": "Scania production Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BPREA à distance",
-        "date_debut": "2026-11-16T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Semaine de l'industrie : CICOR ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-16T12:30:00+00:00",
-        "lieu": "CICOR ANGERS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Semaine de l'industrie : CICOR ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-17T12:30:00+00:00",
-        "lieu": "CICOR ANGERS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Atelier Sénior 360 pour les candidats de l'agence France Travail Capucins",
-        "date_debut": "2026-11-17T12:45:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Chou Chou Ténèbres",
-        "date_debut": "2026-11-14",
-        "lieu": "Théâtre ONYX",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Dans l'objectif de Phot'image",
-        "date_debut": "2026-11-14",
-        "lieu": "Espace culturel Adine-Riom",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "CHERS PARENTS",
-        "date_debut": "2026-11-14",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "LE PORTEUR D'HISTOIRE",
-        "date_debut": "2026-11-14",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-11-14",
-        "lieu": "Maison du don",
         "ville": "Nantes"
       }
     ]
