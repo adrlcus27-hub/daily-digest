@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-11-30",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+        "resume": "L'ancien président a également été condamné à une amende de 100 000 euros et à une interdiction d'exercer toute fonction publique pendant cinq ans.",
+        "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 30 Nov 2026 17:43:07 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
+        "resume": "Syndicats de la fonction publique et du privé appellent à une nouvelle journée de grève pour demander de meilleurs salaires.",
+        "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 30 Nov 2026 16:46:21 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
+        "resume": "Le consultant en affaires publiques Cédric Viot, chargé de récolter les parrainages en faveur de la candidature de Teddy Riner, se retire de la campagne, a appris franceinfo, confirmant une informatio",
+        "lien": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 30 Nov 2026 17:50:52 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "L'ancienne jihadiste Emilie König est condamnée à seize ans de réclusion pour \"association de malfaiteurs terroriste\"",
+        "resume": "\"J'ai été une terroriste\", a reconnu l'accusée de 41 ans, jugée par la cour d'assises spéciale de Paris. Lors de leurs plaidoiries lundi, ses avocats ont appelé la cour d'assises spéciale à \"prendre e",
+        "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/l-ancienne-jihadiste-emilie-konig-est-condamnee-a-seize-ans-de-reclusion-pour-association-de-malfaiteurs-terroriste_8307165.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 30 Nov 2026 19:22:27 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Qui est Alberto Nuñez Feijoo, le très discret conservateur qui devrait succéder à Pedro Sanchez au poste de Premier ministre en Espagne ?",
+        "resume": "Âgé de 65 ans, le président du Parti populaire, prêt à s'allier avec l'extrême droite espagnole pour gouverner, se présente comme un homme aux antipodes de Pedro Sanchez, le Premier ministre socialist",
+        "lien": "https://www.franceinfo.fr/monde/espagne/qui-est-alberto-nunez-feijoo-le-tres-discret-conservateur-qui-devrait-succeder-a-pedro-sanchez-au-poste-de-premier-ministre-en-espagne_8306535.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 30 Nov 2026 13:02:28 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "\"Vox impose sa ligne idéologique\" : l'extrême droite aux portes du pouvoir en Espagne",
+        "resume": "Au lendemain des élections générales anticipées remportées par la droite en Espagne, les conservateurs d'Alberto Nuñez Feijoo doivent composer avec un parti Vox en position de force. Entre convergence",
+        "lien": "https://www.france24.com/fr/europe/20261130-espagne-vox-impose-ligne-id%C3%A9ologique-extr%C3%AAme-droite-portes-pouvoir",
+        "date": "Mon, 30 Nov 2026 17:46:45 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "N.Sarkozy : un verdict historique ?",
+        "resume": "Nicolas Sarkozy a été condamné en appel à cinq ans de prison ferme dans l’affaire du financement libyen de sa campagne présidentielle de 2007. La cour a reconnu l’existence d’un pacte de corruption, m",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261130-n-sarkozy-un-verdict-historique",
+        "date": "Mon, 30 Nov 2026 17:30:40 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Rugby : le XV de France a puisé dans ses réserves de joueurs pour gagner le Championnat des nations",
+        "resume": "Malgré la cascade d'absents en novembre, le XV de France a réussi à décrocher un titre international, en battant au passage deux fois les Springboks, doubles champions du monde en titre, et à terminer",
+        "lien": "https://www.france24.com/fr/sports/20261130-rugby-xv-france-puiser-reserves-joueurs-gagner-championnat-nations-galthie",
+        "date": "Mon, 30 Nov 2026 17:12:08 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.643,
+        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 6.9,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "Billie, à la croisée des mondes",
+        "date_sortie": "2026-11-25",
+        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
+      },
+      {
+        "titre": "Clayface",
+        "date_sortie": "2026-10-21",
+        "synopsis": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre",
+        "note": 7.388,
+        "affiche": "https://image.tmdb.org/t/p/w300/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg"
+      },
+      {
+        "titre": "Wicker",
+        "date_sortie": "2026-10-21",
+        "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle dé",
+        "note": 7.535,
+        "affiche": "https://image.tmdb.org/t/p/w300/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Electric Fantasy",
+        "artiste": "Pierre Schott",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
+        "artiste": "Fritz Reiner",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 2",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Thunk",
+        "artiste": "Jim Moginie",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 1",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-01T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Journée technique valorisation de la laine de mouton (49)",
+        "date_debut": "2026-12-02T09:00:00+00:00",
+        "lieu": "Chambre d'agriculture Pays de la Loire (siège social), Angers (49)",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-04T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Concert de Noël",
+        "date_debut": "2026-12-06T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-08T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
+        "date_debut": "2026-11-30",
+        "lieu": "Archives Départementales de Loire-Atlantique",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Premier Artifice",
+        "date_debut": "2026-11-30",
+        "lieu": "Parc des Chantiers",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Raconte moi une histoire",
+        "date_debut": "2026-11-30",
+        "lieu": "Manou Partages",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Soirée poésie",
+        "date_debut": "2026-11-30",
+        "lieu": "la poissonne rit nantaise",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
+        "date_debut": "2026-11-30",
+        "lieu": "Place du Commerce et Place Royale",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "news": [
       {
@@ -2406,174 +2605,6 @@
         "titre": "Exposition La Lumière allumée",
         "date_debut": "2026-11-17",
         "lieu": "Bibliothèque Bellevue",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Crise sociale : un recours de l'Unef examiné après l'interdiction de rassemblements et cortèges près de lycées et d'universités en région parisienne",
-        "resume": "Des rassemblements et cortèges non déclarés sont interdits \"dans un rayon de 100 mètres autour de certains lycées et établissements d'enseignement supérieur\" de la région, a annoncé la préfecture de p",
-        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mouvement-lyceen-le-lycee-nelson-mandela-rouvre-ses-portes-a-nantes-six-semaines-apres-l-incendie-dont-il-a-ete-victime_8284130.html#xtor=RSS-3-[lestitres]",
-        "date": "Mon, 16 Nov 2026 15:32:21 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Le rassemblement commence par la primaire\" de la droite et du centre pour la présidentielle, plaident un millier d'élus locaux dans une tribune",
-        "resume": "Les signataires du texte paru lundi dans \"Le Figaro\" souhaitent \"éviter une prolifération de candidatures sur laquelle prospéreraient les extrêmes\".",
-        "lien": "https://www.franceinfo.fr/elections/le-rassemblement-commence-par-la-primaire-de-la-droite-et-du-centre-plaident-un-millier-d-elus-locaux-dans-une-tribune_8284796.html#xtor=RSS-3-[lestitres]",
-        "date": "Mon, 16 Nov 2026 13:41:02 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Un quart des Français adhère encore à des préjugés antisémites, alerte une étude",
-        "resume": "Selon un sondage de l'Ifop et de la Fondapol pour l'American Jewish Committee, paru lundi, 24% des Français pensent que les juifs ont \"trop de pouvoir dans le domaine des médias\" ou \"dans le domaine d",
-        "lien": "https://www.franceinfo.fr/societe/antisemitisme/un-quart-des-francais-adhere-encore-a-des-prejuges-antisemites-alerte-une-etude_8284583.html#xtor=RSS-3-[lestitres]",
-        "date": "Mon, 16 Nov 2026 15:33:47 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "L'UE \"salue l'initiative\" de cinq pays souhaitant créer les premiers \"hubs de retour\" pour des personnes migrantes expulsées d'Europe",
-        "resume": "Ces pays doivent détailler les débuts de ce projet en conférence de presse, lundi après-midi.",
-        "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-salue-l-initiative-de-cinq-pays-souhaitant-creer-les-premiers-hubs-de-retour-pour-des-personnes-migrantes-expulsees-d-europe_8284862.html#xtor=RSS-3-[lestitres]",
-        "date": "Mon, 16 Nov 2026 14:29:01 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Le SP95 sous la barre des 2 euros le litre pour la première fois depuis août, suivez en direct l'évolution des prix à la pompe",
-        "resume": "Cette page, actualisée en temps réel, vous permet de suivre l'impact de la guerre au Moyen-Orient sur l'évolution du cours du pétrole et les conséquences sur les prix des carburants à la pompe.",
-        "lien": "https://www.franceinfo.fr/economie/transports/penurie-de-carburants/tableau-de-bord-prix-de-l-essence-et-du-gazole-ruptures-de-stock-cours-du-brent-suivez-en-temps-reel-la-situation-dans-les-stations-service-en-france_7997111.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 23 Sep 2026 17:44:58 +0200"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "L'Arabie saoudite remplace le commandant de la coalition militaire au Yémen",
-        "resume": "L'Arabie saoudite a démis de ses fonctions, lundi, le commandant de la coalition militaire contre les Houthis, au Yémen, remplacé par le chef d'état-major des forces armées saoudiennes, alors que le m",
-        "lien": "https://www.france24.com/fr/moyen-orient/20261116-l-arabie-saoudite-remplace-le-commandant-de-la-coalition-militaire-au-y%C3%A9men",
-        "date": "Mon, 16 Nov 2026 14:45:13 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "L'Iran refuse tout accès à ses installations nucléaires avant la fin du conflit",
-        "resume": "Les inspecteurs de l'AIEA ne pourront pas accéder aux installations nucléaires iraniennes tant que la guerre ne sera pas terminée, a affirmé un haut diplomate après que l'agence onusienne a exhorté Té",
-        "lien": "https://www.france24.com/fr/asie-pacifique/20261116-iran-refuse-tout-acc%C3%A8s-installations-nucl%C3%A9aires-avant-fin-guerre",
-        "date": "Mon, 16 Nov 2026 13:54:34 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Guerre en Ukraine : la France présente dans le pays depuis au moins l'été 2026",
-        "resume": "Des soldats français opèrent depuis plusieurs mois en Ukraine, selon les informations publiées par RFI ce lundi 16 novembre. Il ne s’agit pas de combattre, mais d’apporter un soutien aux forces de Kie",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261116-guerre-en-ukraine-la-france-pr%C3%A9sente-dans-le-pays-depuis-au-moins-l-%C3%A9t%C3%A9-2026",
-        "date": "Mon, 16 Nov 2026 13:44:14 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.323,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.82,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.702,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.472,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.684,
-        "affiche": "https://image.tmdb.org/t/p/w300/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg"
-      },
-      {
-        "titre": "Street Fighter",
-        "date_sortie": "2026-10-13",
-        "synopsis": "En 1993, Ryu et Ken Masters, deux Street Fighters autrefois inséparables, sont replongés dans l’arène lorsque la mystérieuse Chun-Li les recrute pour le prochain World Warrior Tournament : un affrontement brutal où se mê",
-        "note": 6.264,
-        "affiche": "https://image.tmdb.org/t/p/w300/k53HHxQ4rQG0dME6nsofii3QNS7.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Semaine de l'industrie : SCANIA PRODUCTION ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-16T09:30:00+00:00",
-        "lieu": "Scania production Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BPREA à distance",
-        "date_debut": "2026-11-16T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Semaine de l'industrie : CICOR ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-16T12:30:00+00:00",
-        "lieu": "CICOR ANGERS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Semaine de l'industrie : CICOR ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-17T12:30:00+00:00",
-        "lieu": "CICOR ANGERS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Atelier Sénior 360 pour les candidats de l'agence France Travail Capucins",
-        "date_debut": "2026-11-17T12:45:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
-        "date_debut": "2026-11-16",
-        "lieu": "Archives Départementales de Loire-Atlantique",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-11-16",
-        "lieu": "Maison du don",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Raconte moi une histoire",
-        "date_debut": "2026-11-16",
-        "lieu": "Manou Partages",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Noël place du Bouffay",
-        "date_debut": "2026-11-16",
-        "lieu": "Place du Bouffay",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition photo « La violence des regards faits aux femmes »",
-        "date_debut": "2026-11-16",
-        "lieu": "Carré des Services (Le)",
         "ville": "Nantes"
       }
     ]
