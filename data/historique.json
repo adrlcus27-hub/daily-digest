@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-12-02",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+        "resume": "Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.",
+        "lien": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 01 Dec 2026 18:07:57 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+        "resume": "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborate",
+        "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 01 Dec 2026 17:08:33 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
+        "resume": "Les enquêteurs ont repris mardi des fouilles censées durer \"plusieurs jours\", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée",
+        "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 01 Dec 2026 19:34:57 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Les gens se sont habitués\" : pourquoi une arrivée de Vox au pouvoir n'est plus taboue en Espagne, cinquante ans après la fin du franquisme",
+        "resume": "Sans majorité absolue à l'issue des législatives, les conservateurs devraient s'allier avec la formation d'extrême droite pour remplacer le socialiste Pedro Sanchez au pouvoir.",
+        "lien": "https://www.franceinfo.fr/monde/espagne/les-gens-se-sont-habitues-pourquoi-une-arrivee-de-vox-au-pouvoir-n-est-plus-taboue-en-espagne-cinquante-ans-apres-la-fin-du-franquisme_8309316.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 01 Dec 2026 18:22:28 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+        "resume": "Le Premier ministre évoquera lors du Conseil des ministres, mercredi, \"la perspective d'engager la responsabilité du gouvernement\" pour adopter le budget 2027.",
+        "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 01 Dec 2026 23:46:36 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth",
+        "resume": "Le gouvernement libanais a intensifié mardi sa pression sur le Hezbollah, en annonçant le renvoi de l'affaire des explosifs dits de Dahr el-Baïdar (saisis début octobre) devant le Conseil de justice. ",
+        "lien": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
+        "date": "Tue, 01 Dec 2026 23:34:51 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+        "resume": "Septième fortune mondiale selon Forbes, Warren Buffett \"s'est éteint paisiblement\" mardi à l'âge de 96 ans, selon un communiqué de son entreprise Berkshire Hathaway. Réputé pour ses investissements fr",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+        "date": "Tue, 01 Dec 2026 23:25:26 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
+        "resume": "Devant la Chambre des représentants, le cofondateur et dirigeant de Nvidia Jensen Huang doit dévoiler les dessous de sa relation extraconjugale avec Alice Huang, fondatrice et ex-dirigeante de Megaspe",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine",
+        "date": "Tue, 01 Dec 2026 23:03:49 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.662,
+        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.403,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 6.913,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      },
+      {
+        "titre": "Clayface",
+        "date_sortie": "2026-10-21",
+        "synopsis": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre",
+        "note": 7.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg"
+      },
+      {
+        "titre": "Billie, à la croisée des mondes",
+        "date_sortie": "2026-11-25",
+        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
+        "note": 6.433,
+        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
+      },
+      {
+        "titre": "Wicker",
+        "date_sortie": "2026-10-21",
+        "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle dé",
+        "note": 7.548,
+        "affiche": "https://image.tmdb.org/t/p/w300/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Electric Fantasy",
+        "artiste": "Pierre Schott",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
+        "artiste": "Fritz Reiner",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 2",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Thunk",
+        "artiste": "Jim Moginie",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 1",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Journée technique valorisation de la laine de mouton (49)",
+        "date_debut": "2026-12-02T09:00:00+00:00",
+        "lieu": "Chambre d'agriculture Pays de la Loire (siège social), Angers (49)",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-04T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Concert de Noël",
+        "date_debut": "2026-12-06T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-08T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T14:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Un Jardin merveilleux",
+        "date_debut": "2026-12-02",
+        "lieu": "Médiathèque Luce Courville",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-02",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Jeu-concours de Noël – Venez faire briller les étoiles de la rue Rubens !",
+        "date_debut": "2026-12-02",
+        "lieu": "Rue Rubens",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Hivernage à Symbiose",
+        "date_debut": "2026-12-02",
+        "lieu": "Serre symbiose",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Les contes Bafia, de Simon Nwambeben",
+        "date_debut": "2026-12-02",
+        "lieu": "Bibliothèque Bellevue",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "news": [
       {
@@ -2406,205 +2605,6 @@
         "titre": "Don du sang — Maison du don, Nantes",
         "date_debut": "2026-11-18",
         "lieu": "Maison du don",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Manifestations du 17 novembre : à Paris, le cortège s'élance de la place de la Nation",
-        "resume": "L'intersyndicale appelle les agents de la fonction publique à une nouvelle journée d'action pour réclamer une hausse des salaires face à l'inflation.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-greve-et-manifestations-du-17-novembre-suivez-la-journee-de-mobilisation_8285927.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 17 Nov 2026 14:33:39 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Guerre en Ukraine : il est \"absurde\" d'affirmer que des soldats français sur le territoire ukrainien participent directement au conflit, déclare la ministre déléguée aux Armées",
-        "resume": "Plusieurs dizaines de militaires français se trouvent en Ukraine pour de possibles actions de maintenance et de formation, selon les informations de RFI et du \"Monde\", confirmées par France Télévision",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-la-russie-estime-que-la-presence-de-soldats-francais-sur-le-terrain-equivaut-a-une-participation-directe-au-conflit_8286344.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 17 Nov 2026 16:02:35 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Des dérives qui ont introduit le poison de la division\" : les raisons de la candidature de Philippe Diallo face à Gianni Infantino pour la présidence de la Fifa",
-        "resume": "Face à la presse, mardi, le patron de la Fédération française de football a défendu une vision \"solidaire\", représentative du sport \"que les gens aiment\", s'estimant être \"une alternative crédible\" fa",
-        "lien": "https://www.franceinfo.fr/sports/foot/des-derives-qui-ont-introduit-le-poison-de-la-division-les-raisons-de-la-candidature-de-philippe-diallo-face-a-gianni-infantino-pour-la-presidence-de-la-fifa_8286545.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 17 Nov 2026 15:56:27 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Les 403 plus grands data centers américains émettent plus de gaz à effet de serre que certains pays européens, selon des chercheurs de Harvard",
-        "resume": "Avec le développement de l'intelligence artificielle, ces infrastructures très gourmandes en eau et en électricité se multiplient aux Etats-Unis. Une étude scientifique a évalué leur impact sur le cli",
-        "lien": "https://www.franceinfo.fr/environnement/crise-climatique/les-403-plus-grands-data-centers-americains-emettent-plus-de-gaz-a-effet-de-serre-que-certains-pays-europeens-selon-des-chercheurs-de-harvard_8286323.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 17 Nov 2026 15:22:45 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "La Somme et le Pas-de-Calais placés en vigilance orange pluie-inondation à partir de 23 heures",
-        "resume": "Météo-France évoque un \"épisode de fortes averses, ayant un caractère stationnaire, justifiant d'une vigilance particulière en raison des cumuls attendus\".",
-        "lien": "https://www.franceinfo.fr/environnement/meteo/la-somme-et-le-pas-de-calais-places-en-vigilance-orange-pluie-inondation-a-partir-de-23-heures_8286704.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 17 Nov 2026 16:26:22 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Donald Trump dit \"prendre très au sérieux\" une possible menace d'attaque iranienne à Washington",
-        "resume": "En déplacement à Manille, le président des États-Unis a déclaré \"prendre très au sérieux\" une information de la chaîne de télévision CNN, selon laquelle Téhéran projetait un attentat à la \"bombe sale\"",
-        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261117-donald-trump-dit-prendre-tr%C3%A8s-au-s%C3%A9rieux-une-possible-menace-d-attaque-iranienne-%C3%A0-washington",
-        "date": "Tue, 17 Nov 2026 15:20:35 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Lucky Luke, 80 ans et bien vivant sous la plume de Jul",
-        "resume": "Depuis 80 ans, le cowboy solitaire enchante petits et grands. Figure emblématique du Far West inventée par Morris, ensuite rejoint par Goscinny, Lucky Luke nous embarque dans une nouvelle intrigue sur",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261117-lucky-luke-80-ans-et-bien-vivant-sous-la-plume-de-jul",
-        "date": "Tue, 17 Nov 2026 15:11:21 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Le Français Philippe Diallo, l'inattendu challenger de Gianni Infantino à la tête de la Fifa",
-        "resume": "Avec le soutien des associations membres de l'UEFA, le président de la Fédération française de football, Philippe Diallo, a créé la surprise en se portant candidat à la présidence de la Fifa pour l'él",
-        "lien": "https://www.france24.com/fr/sports/20261117-phillippe-diallo-fifa-candidature-fff-infantino-portrait",
-        "date": "Tue, 17 Nov 2026 15:06:10 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.407,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.832,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.685,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.624,
-        "affiche": "https://image.tmdb.org/t/p/w300/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.536,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 9.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/6lwqxIhsKsiz6PM4tzzScn3ok1d.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Semaine de l'industrie : CICOR ANGERS ouvre ses portes !",
-        "date_debut": "2026-11-17T12:30:00+00:00",
-        "lieu": "CICOR ANGERS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Atelier Sénior 360 pour les candidats de l'agence France Travail Capucins",
-        "date_debut": "2026-11-17T12:45:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rendez-vous Angers Emploi",
-        "date_debut": "2026-11-17T13:00:00+00:00",
-        "lieu": "Agence ANGERS LA ROSERAIE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rencontrer un Groupement d'Employeurs pour l'Insertion et la Qualification (GEIQ)",
-        "date_debut": "2026-11-17T13:00:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Réunion visio pour le développement de l'entreprise",
-        "date_debut": "2026-11-17T13:00:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Epicerie solidaire \"Le Comptoir d'Halvêque\"",
-        "date_debut": "2026-11-17",
-        "lieu": "salle des 4 carrés",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Tony Saint Laurent – Stand-up",
-        "date_debut": "2026-11-17",
-        "lieu": "Compagnie du Café-Théâtre",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "NEXT - Note d'intention",
-        "date_debut": "2026-11-17",
-        "lieu": "Bibliothèque Universitaire  Lettres et Sciences Humaines",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "LA GUERRE DES EMEUS",
-        "date_debut": "2026-11-17",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition La Lumière allumée",
-        "date_debut": "2026-11-17",
-        "lieu": "Bibliothèque Bellevue",
         "ville": "Nantes"
       }
     ]
