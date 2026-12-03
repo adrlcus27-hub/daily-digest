@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-03",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Je ne sais pas quand je pourrai me regarder dans un miroir\" : près d'un an après l'incendie de Crans-Montana, le long combat des rescapés pour se reconstruire",
+        "resume": "A l'approche du premier anniversaire de l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés dans la station de ski suisse, Pauline, 26 ans, et Hugo, 20 ans, racontent leur quotidien",
+        "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/temoignages-je-ne-sais-pas-quand-je-pourrai-me-regarder-dans-un-miroir-pres-d-un-an-apres-l-incendie-de-crans-montana-le-long-combat-des-rescapes-pour-se-reconstruire_8311287.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 02 Dec 2026 20:49:22 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "DOCUMENT FRANCETV. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
+        "resume": "Alors que le débat sur l'imposition des grandes fortunes est particulièrement prégnant dans une période budgétaire contrainte, \"Complément d'enquête\" et franceinfo ont eu accès à un document inédit de",
+        "lien": "https://www.franceinfo.fr/economie/impots/document-francetv-comment-certains-des-plus-hauts-patrimoines-de-france-ont-echappe-a-l-impot-sur-le-revenu-il-y-a-dix-ans_8311263.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 03 Dec 2026 06:00:33 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+        "resume": "Depuis l'annonce de sa candidature à l'élection présidentielle, le champion de judo enchaîne les accrocs. Au-delà de ses démêlés avec le fisc, notre enquête révèle que des sociétés de Teddy Riner ont ",
+        "lien": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 03 Dec 2026 06:00:03 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+        "resume": "Le candidat à la présidentielle regrette notamment qu'on ait laissé \"les vannes ouvertes\" après le Covid-19, alors que lui avait ramené le déficit sous 3%.",
+        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 03 Dec 2026 06:28:40 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+        "resume": "Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.",
+        "lien": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 03 Dec 2026 00:52:00 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
+        "resume": "Les Houthis du Yémen et les autorités saoudiennes ont fait état jeudi de nouvelles frappes dans la nuit sur leurs capitales respectives, avec quatre blessés légers recensés à Riyad. L'armée gouverneme",
+        "lien": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+        "date": "Thu, 03 Dec 2026 03:18:56 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
+        "resume": "Une opération de la police et de l'armée haïtiennes, en partenariat avec des mercenaires étrangers et des soldats salvadoriens, était en cours mercredi à Carrefour, une commune côtière limitrophe de P",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-haiti-carrefour-nouvelle-operation-gangs-police-armee-salvador",
+        "date": "Thu, 03 Dec 2026 02:02:37 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
+        "resume": "Une cour d'appel américaine a rejeté mardi une décision de première instance qui avait suspendu l'exécution par peloton, prévue ce jeudi, du condamné à mort Nidal Hasan, auteur d'une fusillade meurtri",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+        "date": "Thu, 03 Dec 2026 01:41:23 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.418,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "Billie, à la croisée des mondes",
+        "date_sortie": "2026-11-25",
+        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
+        "note": 6.525,
+        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 6.913,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      },
+      {
+        "titre": "Ghost Soldier",
+        "date_sortie": "2026-11-04",
+        "synopsis": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, ",
+        "note": 8.511,
+        "affiche": "https://image.tmdb.org/t/p/w300/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"
+      },
+      {
+        "titre": "Obsession",
+        "date_sortie": "2026-05-13",
+        "synopsis": "Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lui… jusqu’à l’obsessi",
+        "note": 8.154,
+        "affiche": "https://image.tmdb.org/t/p/w300/mDCR1frpUvGfIKksuM440VLb7X9.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-04T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Concert de Noël",
+        "date_debut": "2026-12-06T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-08T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T14:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T18:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Mini visite de Surréelles. De Leonor Fini à Hélène Delprat, une autre traversée du surréalisme",
+        "date_debut": "2026-12-03",
+        "lieu": "Musée d'arts de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
+        "date_debut": "2026-12-03",
+        "lieu": "Place du Commerce et Place Royale",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Noël des commerçants",
+        "date_debut": "2026-12-03",
+        "lieu": "Nantes (Centre ville)",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Mini visite de Surréelles. De Leonor Fini à Hélène Delprat, une autre traversée du surréalisme",
+        "date_debut": "2026-12-03",
+        "lieu": "Musée d'arts de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Village de Noël au Hangar 24",
+        "date_debut": "2026-12-03",
+        "lieu": "Hangar 24",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "news": [
       {
@@ -2458,153 +2626,6 @@
         "titre": "L'Étreinte",
         "date_debut": "2026-11-19",
         "lieu": "Place Jean V devant l'entrée du Musée Dobrée",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "La course au nucléaire au cœur de la rencontre entre Trump, Poutine et Xi en Chine",
-        "resume": "Donald Trump, Vladimir Poutine et Xi Jinping sont réunis à Shenzen, en Chine. Lors du sommet de l'Apec, les dirigeants américain, russe et chinois doivent notamment parler du nucléaire. Les trois pays",
-        "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/la-course-au-nucleaire-au-c-ur-de-la-rencontre-entre-trump-poutine-et-xi-en-chine_8288201.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 18 Nov 2026 15:41:33 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Priorité donnée à l'école, rétablissement des comptes publics… Edouard Philippe développe plusieurs mesures de son programme présidentiel",
-        "resume": "Le candidat Horizons à la présidentielle a présenté mercredi, lors d'une conférence de presse, son projet \"à date\".",
-        "lien": "https://www.franceinfo.fr/politique/edouard-philippe/priorite-donnee-a-l-ecole-retablissement-des-comptes-publics-edouard-philippe-met-en-lumiere-plusieurs-mesures-de-son-programme-presidentiel_8287970.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 18 Nov 2026 12:51:52 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Une Amérique fragmentée\" : comment la saga de jeux vidéo \"GTA\" a réinventé son regard sur le rêve américain",
-        "resume": "Des voitures, des armes, des courses-poursuites… Sous ses allures de jeu de gangster urbain, \"Grand Theft Auto\" a, en plus de trente ans, pu affiner un regard critique de la société américaine et de s",
-        "lien": "https://www.franceinfo.fr/culture/jeux-video/une-amerique-fragmentee-comment-la-saga-de-jeux-video-gta-a-reinvente-son-regard-sur-le-reve-americain_8287151.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 18 Nov 2026 07:09:03 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Quelque 3 000 élèves sont passés en conseil de discipline entre septembre et début novembre du fait de violences lors de la mobilisation lycéenne",
-        "resume": "A Paris, une \"quinzaine d'élèves\" ont été exclus définitivement de leur établissement, a annoncé le ministre Edouard Geffray.",
-        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/quelque-3-000-eleves-sont-passes-en-conseil-de-discipline-entre-septembre-et-debut-novembre-du-fait-de-violences-lors-de-la-mobilisation-lyceenne_8288273.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 18 Nov 2026 14:22:47 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Attaque américaine sur l'île de Qeshm, réplique iranienne sur les pays du Golfe… On fait le point sur le regain de tensions entre l'Iran et les Etats-Unis",
-        "resume": "Ces nouvelles tensions au Moyen-Orient interviennent alors que Donald Trump est attendu en Chine pour un sommet inédit avec ses homologues chinois et russe.",
-        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/attaque-americaine-sur-l-ile-de-qeshm-replique-iranienne-sur-les-pays-du-golfe-on-fait-le-point-sur-le-regain-de-tensions-entre-l-iran-et-les-etats-unis_8287895.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 18 Nov 2026 11:10:17 +0100"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.414,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.839,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.6,
-        "affiche": "https://image.tmdb.org/t/p/w300/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.664,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 8.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/6lwqxIhsKsiz6PM4tzzScn3ok1d.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Devenir agent de sécurité H/F",
-        "date_debut": "2026-11-18T08:00:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Réunion d'information collective sur les métiers du transport et de la logistique",
-        "date_debut": "2026-11-18T08:45:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Réunion d'Information visite de la FAB'ACADEMY - Venez découvrir les métiers en INDUSTRIE !",
-        "date_debut": "2026-11-18T13:00:00+00:00",
-        "lieu": "Agence ANGERS LA ROSERAIE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Réunion d'Information visite de la FAB'ACADEMY - Venez découvrir les métiers en INDUSTRIE !",
-        "date_debut": "2026-11-18T13:00:00+00:00",
-        "lieu": "Agence ANGERS LA ROSERAIE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-11-18T14:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Contes & comptines",
-        "date_debut": "2026-11-18",
-        "lieu": "Centre socioculturel des Bourderies",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Premier Artifice",
-        "date_debut": "2026-11-18",
-        "lieu": "Parc des Chantiers",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Éléphantart – Mémoires d’éléphants",
-        "date_debut": "2026-11-18",
-        "lieu": "École des Beaux-Arts de Nantes Saint-Nazaire",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Stage radio à Jet FM – Saint-Herblain",
-        "date_debut": "2026-11-18",
-        "lieu": "Radio JetFM",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-11-18",
-        "lieu": "Maison du don",
         "ville": "Nantes"
       }
     ]
