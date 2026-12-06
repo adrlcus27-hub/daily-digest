@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-12-06",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Présidentielle 2027 : Raphaël Glucksmann débute son discours lors de son premier grand meeting de campagne à Paris",
+        "resume": "Plus de 12 000 personnes sont rassemblées à La Villette, dans le 19e arrondissement, annonce l'équipe du candidat Place publique-Parti socialiste.",
+        "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+        "date": "Sun, 06 Dec 2026 16:12:44 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+        "resume": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 ",
+        "lien": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
+        "date": "Sun, 06 Dec 2026 13:24:25 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+        "resume": "La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.",
+        "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
+        "date": "Sun, 06 Dec 2026 13:07:41 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi",
+        "resume": "Parti en quatrième position, le Néerlandais a gagné son duel avec Kimi Antonelli, dimanche, avant de prendre la tête dans l'avant-dernier tour.",
+        "lien": "https://www.franceinfo.fr/sports/auto-moto/formule-1/max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-de-formule-1-a-abu-dhabi_8317176.html#xtor=RSS-3-[lestitres]",
+        "date": "Sun, 06 Dec 2026 15:36:48 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+        "resume": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
+        "lien": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
+        "date": "Sun, 06 Dec 2026 11:45:31 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
+        "resume": "L'armée ​israélienne a annoncé dimanche 6 décembre avoir tué le chef de la branche armée du Hamas, Nafez Sbeih, dans ​une frappe à Gaza dans la nuit de samedi à dimanche 6 décembre, dont des résidents",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza",
+        "date": "Sun, 06 Dec 2026 14:37:22 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Syrie : deux ans après la chute de Bachar al-Assad, la quête des disparus continue",
+        "resume": "La Syrie est l'un des pays comptant le plus grand nombre de disparus au monde : entre 120 000 et 300 000 personnes sont portées disparues depuis 1970. Au moins 160 000 de ces disparitions sont imputée",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-la-qu%C3%AAte-des-disparus-continue",
+        "date": "Sun, 06 Dec 2026 14:36:19 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+        "resume": "Deux mois après sa victoire à la primaire de la gauche social-démocrate, Raphaël Glucksmann espère une démonstration de force et mobiliser les socialistes ce dimanche 6 décembre pour son premier meeti",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-%C3%A0-paris-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting",
+        "date": "Sun, 06 Dec 2026 14:34:16 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.383,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "",
+        "note": 7.3,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Scene",
+        "date_sortie": "2026-11-06",
+        "synopsis": "",
+        "note": 7.862,
+        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      {
+        "titre": "Billie, à la croisée des mondes",
+        "date_sortie": "2026-11-25",
+        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 6.96,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
+        "artiste": "Fritz Reiner",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Complete Recordings on Decca & Philips",
+        "artiste": "London Philharmonic Orchestra",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Gate Zero",
+        "artiste": "S28",
+        "date_sortie": "2026-12-04"
+      },
+      {
+        "titre": "Make It To Forever",
+        "artiste": "Scott McCloud",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Symphony no. 7",
+        "artiste": "Dmitri Shostakovich",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Concert de Noël",
+        "date_debut": "2026-12-06T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-08T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T14:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T18:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BPREA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Vague après vague, vallon après vallon",
+        "date_debut": "2026-12-06",
+        "lieu": "Atelier de Yann Quemeneur",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "1er dimanche du mois : entrée gratuite au musée Jules Verne",
+        "date_debut": "2026-12-06",
+        "lieu": "Musée Jules Verne",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Petit Marché de l'Art #34",
+        "date_debut": "2026-12-06",
+        "lieu": "Galerie le Rayon Vert",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "LA GUERRE DES EMEUS",
+        "date_debut": "2026-12-06",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "MERLIN, les nouvelles aventures",
+        "date_debut": "2026-12-06",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "news": [
       {
@@ -2427,205 +2626,6 @@
         "titre": "CHERS PARENTS",
         "date_debut": "2026-11-22",
         "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Mobilisation du 21 novembre : 44 rassemblements ont été recensés par le ministère de l'Intérieur sur le territoire national",
-        "resume": "Ces actions s'inscrivent dans le cadre d'un appel européen de syndicats et associations de défense du droit au logement à des actions coordonnées sur trois jours, de vendredi à dimanche.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-21-novembre-syndicats-et-gilets-jaunes-appellent-a-manifester-pour-la-jeunesse-et-contre-la-vie-chere-pour-le-sixieme-samedi-d-affilee_8293460.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 21 Nov 2026 14:55:59 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Le remorquage du cargo échoué dans les Landes pourrait prendre plusieurs jours, selon la préfecture",
-        "resume": "L'\"Abeille Bretagne\", le bateau remorqueur, est attendu sur zone samedi, mais ne pourra pas s'approcher à moins de 900 mètres, en raison des faibles fonds marins.",
-        "lien": "https://www.franceinfo.fr/faits-divers/le-remorquage-du-cargo-echoue-dans-les-landes-pourrait-prendre-plusieurs-jours-selon-la-prefecture_8293727.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 21 Nov 2026 14:06:49 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Le président du Conseil européen propose un budget de l'UE en baisse de 204 milliards d'euros, aussitôt rejeté par la France",
-        "resume": "Cette version revue à la baisse intègre également une proposition de nouvelle taxe sur les grandes entreprises du secteur numérique, a confirmé Antonio Costa, qui veut mettre à l'étude la taxation des",
-        "lien": "https://www.franceinfo.fr/monde/europe/sommet-de-l-ue/le-president-du-conseil-europeen-propose-un-budget-de-l-ue-en-baisse-de-204-milliards-d-euros-aussitot-rejete-par-la-france_8293637.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 21 Nov 2026 12:27:41 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Quatre mois après le mégafeu au Porge, \"il y a énormément de douleur\" parmi les habitants, souligne le maire Martial Zaninetti",
-        "resume": "Entre attentes interminables, incertitudes sur les indemnisations et difficultés à se projeter dans l'avenir, les sinistrés du Porge, en Gironde, peinent à tourner la page. Le maire de la commune, Mar",
-        "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/incendies-en-gironde/quatre-mois-apres-le-megafeu-au-porge-il-y-a-enormement-de-douleur-parmi-les-habitants-souligne-le-maire-martial-zaninetti_8293673.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 21 Nov 2026 12:25:29 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Black Week, Cyber Monday, Black Month… Pourquoi les commerçants n'attendent-ils plus le Black Friday pour casser les prix ?",
-        "resume": "Les offres promotionnelles se multiplient en novembre et ne concernent plus seulement le dernier vendredi du mois. Une stratégie qui vise à capter les achats de Noël avant la concurrence.",
-        "lien": "https://www.franceinfo.fr/economie/black-week-cyber-monday-black-month-pourquoi-les-commercants-n-attendent-ils-plus-le-black-friday-pour-casser-les-prix_8284550.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 21 Nov 2026 07:17:38 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Une \"attaque de drone\" contre un cargo russe détectée dans le golfe de Finlande",
-        "resume": "Une \"attaque de drone\" contre un cargo russe dans le golfe de Finlande a été détectée par l'armée finlandaise, samedi, selon le ministère de la Défense du pays nordique, qui en a informé ses alliés au",
-        "lien": "https://www.france24.com/fr/europe/20261121-une-attaque-de-drone-contre-un-cargo-russe-d%C3%A9tect%C3%A9e-dans-le-golfe-de-finlande",
-        "date": "Sat, 21 Nov 2026 13:13:08 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Manifestations en France : la révolution en fanfare ?",
-        "resume": "Au départ des récentes manifestations, il y a souvent un orchestre. La fanfare se poursuit ensuite dans le cortège : une façon d'exprimer sa colère autrement. \"On peut danser une colère\", assure une m",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261121-manifestations-en-france-la-r%C3%A9volution-en-fanfare",
-        "date": "Sat, 21 Nov 2026 12:39:25 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Acte VI de la mobilisation : les manifestants se rassemblent place de la République",
-        "resume": "Ce samedi 21 novembre, les manifestations reprennent à travers la France. Notre envoyé spécial Sylvain Rousseau est en direct de la place de la République, point de départ du cortège. \"Il y a un appel",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261121-acte-vi-de-la-mobilisation-les-manifestants-se-rassemblent-place-de-la-r%C3%A9publique",
-        "date": "Sat, 21 Nov 2026 12:36:55 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.4,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/6lwqxIhsKsiz6PM4tzzScn3ok1d.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.846,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.4,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.691,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/uxYPnpkSmG1iluoSB0fOtYK7BfM.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI - Métamorphose - 11 avenue de la constitution",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI maine et loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Matinale création d'entreprise (pour les porteurs de projet ou début de création) Angers Balzac",
-        "date_debut": "2026-11-24T08:30:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Visio Opportunités du moment - Angers Capucins",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Découverte des Métiers de la Métallurgie : Plongez dans l'Univers Industriel avec l'UIMM",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS EUROPE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Exposition « Architecture (s) et grands ensembles »",
-        "date_debut": "2026-11-21",
-        "lieu": "École nationale supérieure d’architecture - ensa",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "IMPRO CONTENDERS - Saison 4",
-        "date_debut": "2026-11-21",
-        "lieu": "Mystère Comedy Club",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "IMPRO CONTENDERS - Saison 4",
-        "date_debut": "2026-11-21",
-        "lieu": "Mystère Comedy Club",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Animation enfants 7/11 ans – Château des ducs de Bretagne",
-        "date_debut": "2026-11-21",
-        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-11-21",
-        "lieu": "Place de la Monnaie",
         "ville": "Nantes"
       }
     ]
