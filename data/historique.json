@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-07",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+        "resume": "Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028.",
+        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 07 Dec 2026 18:02:07 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+        "resume": "Le \"routard du crime\", Francis Heaulme, est mort lundi à 67 ans en détention, avant d'avoir pu comparaître pour un douzième meurtre dont il était accusé, celui de Jean-Joseph Clément, commis en 1989 d",
+        "lien": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 07 Dec 2026 17:10:27 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\"",
+        "resume": "Le candidat de LFI était interrogé lundi, à l'instar d'autres prétendants à l'Elysée, par l'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme da",
+        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 07 Dec 2026 13:46:54 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+        "resume": "Les parents d'une étudiante grenobloise ont déposé plainte contre X pour homicide involontaire pour comprendre pourquoi son appel de détresse aux urgences n'a pas donné lieu à une intervention plus ra",
+        "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 07 Dec 2026 17:54:29 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le prix Clémentine Vergnaud 2026 décerné au podcast \"Là où les croix tombent\"",
+        "resume": "Ce concours de podcasts est dédié aux étudiants en école de journalisme reconnue. Il met à l'honneur le reportage et le témoignage, deux marqueurs forts du travail de Clémentine Vergnaud, journaliste ",
+        "lien": "https://www.franceinfo.fr/economie/medias/le-prix-clementine-vergnaud-2026-decerne-au-podcast-la-ou-les-croix-tombent_8318796.html#xtor=RSS-3-[lestitres]",
+        "date": "Mon, 07 Dec 2026 19:21:17 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
+        "resume": "Alors que les troupes salvadoriennes poursuivent leurs opérations en Haïti, le centre hospitalier de Fontaine, situé à Cité Soleil, au nord de Port-au-Prince, craint d’être touché par des frappes de f",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador",
+        "date": "Mon, 07 Dec 2026 18:13:27 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le pic d'El Niño est atteint: quelles conséquences pour le climat?",
+        "resume": "Le pic du super El Niño est atteint. Il provoque une anomalie de +3,8°C dans le Pacifique. Il provoque des pluies diluviennes en Equateur, où il a fait 45 morts en 3 mois. Il est aussi à l'origine des",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261207-le-pic-d-el-ni%C3%B1o-est-atteint-quelles-cons%C3%A9quences-pour-le-climat",
+        "date": "Mon, 07 Dec 2026 17:47:53 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Face au Hezbollah, l’État va-t-il céder ?",
+        "resume": "Au Liban, les partisans du Hezbollah poursuivent leur mobilisation contre le gouvernement depuis sept jours. À l’origine de cette crise : la décision des autorités de saisir la justice dans une affair",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der",
+        "date": "Mon, 07 Dec 2026 17:42:32 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 8.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.633,
+        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
+      },
+      {
+        "titre": "Scene",
+        "date_sortie": "2026-11-06",
+        "synopsis": "",
+        "note": 7.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      {
+        "titre": "You Can See Everything",
+        "date_sortie": "2026-12-01",
+        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
+        "note": 8.318,
+        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
+      },
+      {
+        "titre": "Hope",
+        "date_sortie": "2026-10-28",
+        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
+        "note": 7.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
+      },
+      {
+        "titre": "Billie, à la croisée des mondes",
+        "date_sortie": "2026-11-25",
+        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-08T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T14:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T18:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BPREA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BP REA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
+        "date_debut": "2026-12-07",
+        "lieu": "Archives Départementales de Loire-Atlantique",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – We Rise by Lifting Others",
+        "date_debut": "2026-12-07",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
+        "date_debut": "2026-12-07",
+        "lieu": "Place du Commerce et Place Royale",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-07",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Raconte moi une histoire",
+        "date_debut": "2026-12-07",
+        "lieu": "Manou Partages",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "news": [
       {
@@ -2458,174 +2626,6 @@
         "titre": "La Grande Plantation Populaire",
         "date_debut": "2026-11-23",
         "lieu": "Nantes Centre et Quartiers",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Couper les subventions aux associations \"politisées\" \"n'est pas du chantage\", assure Marine Le Pen",
-        "resume": "La candidate à la présidentielle avait annoncé lundi qu'elle cessera de financer certaines associations qu'elle juge trop politiques si elle remporte l'élection de 2027.",
-        "lien": "https://www.franceinfo.fr/elections/presidentielle/direct-campagne-presidentielle-la-secretaire-generale-de-la-cfdt-marylise-leon-appelle-a-changer-la-date-pour-eviter-un-second-tour-le-2-mai_8294528.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 22 Nov 2026 14:59:36 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Crise climatique : l'Union européenne \"s'oppose\" à l'adoption de la déclaration finale de la COP31, après quasiment deux jours de prolongations",
-        "resume": "La dernière version du projet d'accord soumise dimanche aux participants à Antalya, en Turquie, ne contient toujours pas d'appel explicite à sortir des énergies fossiles.",
-        "lien": "https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/direct-l-union-europeenne-s-oppose-a-l-adoption-de-la-declaration-finale-de-la-cop31-apres-pres-de-deux-jours-de-prolongations_8294819.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 22 Nov 2026 14:16:54 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Désiré Doué souffre d'une rupture du ligament croisé antérieur du genou droit et devra être opéré \"d'ici la fin du mois\"",
-        "resume": "Le PSG a annoncé, dimanche, que Désiré Doué \"subira une intervention chirurgicale d’ici la fin du mois\".",
-        "lien": "https://www.franceinfo.fr/sports/foot/psg/desire-doue-souffre-d-une-rupture-du-ligament-croise-anterieur-du-genou-droit-et-devra-etre-opere-d-ici-la-fin-du-mois_8294843.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 22 Nov 2026 13:14:52 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "La multiplication des incidents militaires fait craindre une escalade entre la Russie et l'Otan",
-        "resume": "Alors que la Finlande soupçonne un hélicoptère russe d'avoir violé son espace aérien, les incidents se multiplient sur tout l'arc est-européen, de la mer Baltique à la mer Noire.",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-multiplication-des-incidents-militaires-fait-craindre-une-escalade-entre-la-russie-et-l-otan_8294615.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 22 Nov 2026 10:57:56 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "En Cisjordanie occupée, une enquête ouverte après des incendies imputés à des colons israéliens",
-        "resume": "Gadi Eisenkot, rival du Premier ministre sortant Benyamin Nétanyahou et chargé par le chef de l'Etat de former un gouvernement, a dénoncé ces actes, qu'il a qualifiés de \"terrorisme juif\" ébranlant \"l",
-        "lien": "https://www.franceinfo.fr/monde/israel/une-enquete-ouverte-apres-des-incendies-imputes-a-des-colons-israeliens-en-cisjordanie-occupee_8294669.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 22 Nov 2026 14:20:08 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "France : cinquantenaire de la mort d’André Malraux ce lundi",
-        "resume": "Ce lundi 23 novembre, la France commémorera le cinquantenaire de la mort d'André Malraux. Écrivain, résistant, ministre des Affaires culturelles, André Malraux aura été un homme d'engagement au servic",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261122-france-cinquantenaire-de-la-mort-d-andr%C3%A9-malraux-ce-lundi",
-        "date": "Sun, 22 Nov 2026 12:40:43 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Climat : la COP31 en Turquie devient la plus longue de l'histoire",
-        "resume": "La COP31 en Turquie, qui en est à près de 44 heures de prolongations, les pays ne parvenant pas à se mettre d'accord sur un texte final, est devenue la plus longue COP Climat de l'histoire, battant le",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261122-climat-la-cop31-en-turquie-devient-la-plus-longue-de-l-histoire",
-        "date": "Sun, 22 Nov 2026 12:38:21 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Italie : décès de Gianni De Gennaro, ex-chef de la police",
-        "resume": "Un ancien chef de la police italienne, qui faisait l'objet d'une enquête en lien avec l'assassinat en 1992 du juge antimafia Paolo Borsellino, a été retrouvé mort, rapporte la presse italienne samedi ",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261122-italie-d%C3%A9c%C3%A8s-de-gianni-de-gennaro-ex-chef-de-la-police",
-        "date": "Sun, 22 Nov 2026 12:37:35 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.6,
-        "affiche": "https://image.tmdb.org/t/p/w300/6lwqxIhsKsiz6PM4tzzScn3ok1d.jpg"
-      },
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.454,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.856,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.421,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.7,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.484,
-        "affiche": "https://image.tmdb.org/t/p/w300/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI - Métamorphose - 11 avenue de la constitution",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI maine et loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Matinale création d'entreprise (pour les porteurs de projet ou début de création) Angers Balzac",
-        "date_debut": "2026-11-24T08:30:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Visio Opportunités du moment - Angers Capucins",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Découverte des Métiers de la Métallurgie : Plongez dans l'Univers Industriel avec l'UIMM",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS EUROPE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Découverte de Surréelles. De Leonor Fini à Hélène Delprat, une autre traversée du surréalisme",
-        "date_debut": "2026-11-22",
-        "lieu": "Musée d'arts de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Visite guidée de l'exposition Maternités",
-        "date_debut": "2026-11-22",
-        "lieu": "Chronographe (Le)",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Réaliser un kakemono à l'encre sur papier de riz : thématique végétale",
-        "date_debut": "2026-11-22",
-        "lieu": "Atelier Le Coquillage et l’Oreille",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Visite et atelier en famille – Noël au château",
-        "date_debut": "2026-11-22",
-        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "CHERS PARENTS",
-        "date_debut": "2026-11-22",
-        "lieu": "Théâtre 100 Noms",
         "ville": "Nantes"
       }
     ]
