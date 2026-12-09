@@ -1,5 +1,152 @@
 [
   {
+    "date": "2026-12-09",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+        "resume": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
+        "lien": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 09 Dec 2026 19:31:27 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
+        "resume": "Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.",
+        "lien": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 09 Dec 2026 20:58:23 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
+        "resume": "Julien, un homme de 25 ans a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 09 Dec 2026 20:54:01 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+        "resume": "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude ",
+        "lien": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 09 Dec 2026 19:16:42 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Creux bleutés, champ magnétique, glaces aux pôles... Les mystères de Mercure bientôt révélés par la sonde BepiColombo",
+        "resume": "Après un lancement en 2018, la mission des agences spatiales européenne et japonaise arrive enfin dans les environs de la première planète du système solaire.",
+        "lien": "https://www.franceinfo.fr/sciences/astronomie/creux-bleutes-champ-magnetique-glaces-aux-poles-les-mysteres-de-mercure-bientot-reveles-par-la-sonde-bepicolombo_8321295.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 09 Dec 2026 16:26:45 +0100"
+      }
+    ],
+    "films": [
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 7.833,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 0.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.638,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "Scene",
+        "date_sortie": "2026-11-06",
+        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
+        "note": 7.757,
+        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 0.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Wildwood : La prophétie de la forêt",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
+        "note": 8.3,
+        "affiche": "https://image.tmdb.org/t/p/w300/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T14:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Au coeur des archives photographiques",
+        "date_debut": "2026-12-09T18:00:00+00:00",
+        "lieu": "Archives départementales de Maine-et-Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BPREA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BP REA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Pourquoi un client achèterait-il vos vins ? Construire une marque qui fait la différence",
+        "date_debut": "2026-12-11T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Exposition Le Muséum au fil du temps",
+        "date_debut": "2026-12-09",
+        "lieu": "Place de la Monnaie",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
+        "date_debut": "2026-12-09",
+        "lieu": "Archives Départementales de Loire-Atlantique",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Grandir comme la rivière",
+        "date_debut": "2026-12-09",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Pause-café",
+        "date_debut": "2026-12-09",
+        "lieu": "RIG Malville",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Festival ExtrAnimation 2026",
+        "date_debut": "2026-12-09",
+        "lieu": "Nantes et communes de la métropole",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "news": [
       {
@@ -2427,174 +2574,6 @@
         "titre": "Cadavre exquis (8/11 ans)",
         "date_debut": "2026-11-25",
         "lieu": "Musée d'arts de Nantes",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Les ménages ont été amenés à puiser dans leur épargne\" : on vous explique pourquoi le livret A est laissé pour compte",
-        "resume": "Baisse du pouvoir d'achat, concurrence de l'assurance-vie, inflation... Entre janvier et octobre, les Français ont retiré 9,5 milliards d'euros de plus sur leurs livrets A qu'ils n'en ont déposé.",
-        "lien": "https://www.franceinfo.fr/economie/votre-argent/livret-a/les-menages-ont-ete-amenes-a-puiser-dans-leur-epargne-on-vous-explique-pourquoi-le-livret-a-est-laisse-pour-compte_8297343.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 24 Nov 2026 13:21:15 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Mayotte appelle au secours, encore et encore !\" : la députée Estelle Youssouffa interpelle le ministre de l'Intérieur à l'Assemblée nationale",
-        "resume": "La députée de Mayotte Estelle Youssouffa a vivement interpellé mardi Laurent Nuñez, ministre de l’Intérieur, sur le manque de renforts permanents des forces de l’ordre dans le département. Face à elle",
-        "lien": "https://la1ere.franceinfo.fr/mayotte/mayotte-appelle-au-secours-encore-et-encore-estelle-youssouffa-interpelle-le-ministre-de-l-interieur-a-l-assemblee-nationale-1761155.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 24 Nov 2026 17:51:29 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Projet français, dépendance chinoise, exemple américain… Quatre questions sur les \"stocks stratégiques de terres rares et métaux\"",
-        "resume": "L'Élysée a annoncé lundi que la France va se doter de \"stocks stratégiques\" de \"terres rares et certains métaux prioritaires\", inspirés des réserves qui existent pour le pétrole, afin de pallier les d",
-        "lien": "https://www.franceinfo.fr/economie/projet-francais-dependance-chinoise-exemple-americain-quatre-questions-sur-les-stocks-strategiques-de-terres-rares-et-metaux_8297829.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 24 Nov 2026 15:27:09 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Nicolas Sarkozy et Carla Bruni renvoyés en procès dans l'affaire de la fausse rétractation de Ziad Takieddine, notamment pour association de malfaiteurs",
-        "resume": "L'ancien président et son épouse sont renvoyés pour association de malfaiteurs en vue de préparer une escroquerie en bande organisée ainsi que recel de subornation de témoin.",
-        "lien": "https://www.franceinfo.fr/societe/justice/nicolas-sarkozy-et-carla-bruni-sont-renvoyes-en-proces-dans-l-affaire-de-la-fausse-retractation-de-ziad-takieddine-notamment-pour-association-de-malfaiteurs_8297655.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 24 Nov 2026 13:49:57 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Laurent Nuñez dit avoir proposé un successeur au préfet Hugues Moutouh, accusé d'avoir fait fuiter des informations au RN",
-        "resume": "S'exprimant lors des questions au gouvernement à l'Assemblée nationale mardi après-midi, le ministre de l'Intérieur a ajouté avoir \"pris acte\" du souhait du préfet Moutouh d'être démis de ses fonction",
-        "lien": "https://www.franceinfo.fr/politique/front-national/video-laurent-nunez-dit-avoir-propose-un-successeur-au-prefet-hugues-moutouh-accuse-d-avoir-fait-fuite-des-informations-au-rn_8297919.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 24 Nov 2026 17:25:27 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "David Lisnard, le candidat ultralibéral qui chamboule la campagne à droite",
-        "resume": "Le président de l'Association des maires de France, David Lisnard, est le candidat surprise de la droite à l'élection présidentielle. Issu du parti Les Républicains, il est entré en campagne au printe",
-        "lien": "https://www.france24.com/fr/france/20261124-france-presidentielle-2027-david-lisnard-candidat-ultraliberal-chamboule-campagne-droite",
-        "date": "Tue, 24 Nov 2026 16:43:24 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Protection des forêts : les peuples autochtones veulent peser dans les décisions",
-        "resume": "Ils veulent faire entendre leurs voix dans le tumulte du monde. Réunis à Paris pour un premier sommet international qui leur est consacré, les peuples autochtones entendent faire reconnaître leurs dro",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261124-protection-des-for%C3%AAts-les-peuples-autochtones-veulent-peser-dans-les-d%C3%A9cisions",
-        "date": "Tue, 24 Nov 2026 16:14:03 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Sénégal vainqueur de la CAN : fin du feuilleton ?",
-        "resume": "Le Tribunal arbitral du sport confirme le sacre du Sénégal lors de la Coupe d'Afrique des nations 2025, aux dépens du Maroc qui avait obtenu le titre sur tapis vert. La fédération marocaine indique qu",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261124-s%C3%A9n%C3%A9gal-vainqueur-de-la-can-fin-du-feuilleton",
-        "date": "Tue, 24 Nov 2026 15:56:16 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.804,
-        "affiche": "https://image.tmdb.org/t/p/w300/2crlvf4VsSQORysk1A8o2jBUduI.jpg"
-      },
-      {
-        "titre": "Malfaisante",
-        "date_sortie": "2026-10-14",
-        "synopsis": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipul",
-        "note": 6.541,
-        "affiche": "https://image.tmdb.org/t/p/w300/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.869,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.676,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.514,
-        "affiche": "https://image.tmdb.org/t/p/w300/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI - Métamorphose - 11 avenue de la constitution",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Journée de la transition numérique",
-        "date_debut": "2026-11-24T08:00:00+00:00",
-        "lieu": "CCI maine et loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Matinale création d'entreprise (pour les porteurs de projet ou début de création) Angers Balzac",
-        "date_debut": "2026-11-24T08:30:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Visio Opportunités du moment - Angers Capucins",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS CAPUCINS",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Découverte des Métiers de la Métallurgie : Plongez dans l'Univers Industriel avec l'UIMM",
-        "date_debut": "2026-11-24T13:00:00+00:00",
-        "lieu": "Agence ANGERS EUROPE",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Le Premier Artifice",
-        "date_debut": "2026-11-24",
-        "lieu": "Parc des Chantiers",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Atelier peinture, intuitive et créatives",
-        "date_debut": "2026-11-24",
-        "lieu": "Manou Partages",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Sauvez vos projets (et peut-être le monde) avec la méthode itérative",
-        "date_debut": "2026-11-24",
-        "lieu": "École des Beaux-Arts de Nantes Saint-Nazaire",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Epicerie solidaire \"Le Comptoir d'Halvêque\"",
-        "date_debut": "2026-11-24",
-        "lieu": "salle des 4 carrés",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Salima Passion en rodage",
-        "date_debut": "2026-11-24",
-        "lieu": "Compagnie du Café-Théâtre",
         "ville": "Nantes"
       }
     ]
