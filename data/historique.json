@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-10",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"On est devenus les cancres de l'Europe\" en matière d'éducation, déplore David Lisnard dans \"L'Heure de vérité\" sur France 2",
+        "resume": "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participe à sa première grande émission de campagne jeudi soir.",
+        "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 10 Dec 2026 22:20:06 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+        "resume": "Sur les 120 députés que compte la Knesset, 58 ont voté pour le nouveau gouvernement, et 50 contre, les 12 autres s'étant abstenus ou étant absents.",
+        "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 10 Dec 2026 21:28:32 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+        "resume": "Comment vit-on à Kiev, sous les bombes russes ? Les sirènes y retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les pl",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 10 Dec 2026 21:42:11 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+        "resume": "L'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 milliards initialement prévus.",
+        "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 10 Dec 2026 20:57:18 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
+        "resume": "Le nombre de sans-abri, en France hexagonale, a doublé en dix. La fondatrice de l'association Anne Lorient, ancienne sans-abri, explique les difficultés que rencontrent les sans domiciles fixes.",
+        "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 10 Dec 2026 20:01:47 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Israël : les nerfs d'acier de Gadi Eisenkot pour détrôner Benjamin Netanyahu",
+        "resume": "L'ancien général Gadi Eisenkot a été désigné, jeudi, Premier ministre d'Israël avec la promesse de tourner la page du long règne de Benjamin Netanyahu, qui a profondément divisé le pays et terni son i",
+        "lien": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+        "date": "Thu, 10 Dec 2026 21:28:16 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Au Sénégal, deux députés du Pastef ont été exclus de l'Assemblée nationale",
+        "resume": "Au Sénégal le Pastef d'Ousmane Sonko a mis ses menaces à exécution. Deux deux députés du parti qui s'étaient rapprochés ouvertement du Président Bassirou Diomaye Faye ont été exclut de l'Assemblée nat",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261210-au-s%C3%A9n%C3%A9gal-deux-d%C3%A9put%C3%A9s-du-pastef-ont-%C3%A9t%C3%A9-exclus-de-l-assembl%C3%A9e-nationale",
+        "date": "Thu, 10 Dec 2026 21:21:52 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Israël : les intox de Netanyahu pour saboter l'alliance entre Eisenkot et les partis arabes",
+        "resume": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël après avoir obtenu la confiance de la Knesset, plus d'un mois après les élections. Dans cet intervalle, son prédécesseur Benyamin Netanyahu a",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261210-isra%C3%ABl-les-intox-de-netanyahu-pour-saboter-l-alliance-entre-eisenkot-et-les-partis-arabes",
+        "date": "Thu, 10 Dec 2026 20:51:42 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 7.9,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 0.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.632,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "Scene",
+        "date_sortie": "2026-11-06",
+        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
+        "note": 7.575,
+        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      {
+        "titre": "Comment braquer une banque",
+        "date_sortie": "2026-11-10",
+        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
+        "note": 6.37,
+        "affiche": "https://image.tmdb.org/t/p/w300/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 5.231,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Webinaire - Présentation du BPREA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Webinaire - Présentation du BP REA à distance",
+        "date_debut": "2026-12-10T11:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Pourquoi un client achèterait-il vos vins ? Construire une marque qui fait la différence",
+        "date_debut": "2026-12-11T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-11T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "THE LAST RAVE - LE CHABADA - FULLBLAST",
+        "date_debut": "2026-12-12T20:30:00+00:00",
+        "lieu": "Le Chabada",
+        "ville": "Angers"
+      },
+      {
+        "titre": "LE PORTEUR D'HISTOIRE",
+        "date_debut": "2026-12-10",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
+        "date_debut": "2026-12-10",
+        "lieu": "Archives Départementales de Loire-Atlantique",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Petit Marché de l'Art #34",
+        "date_debut": "2026-12-10",
+        "lieu": "Galerie le Rayon Vert",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Noël place du Bouffay",
+        "date_debut": "2026-12-10",
+        "lieu": "Place du Bouffay",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Noël des commerçants",
+        "date_debut": "2026-12-10",
+        "lieu": "Nantes (Centre ville)",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "news": [
       {
@@ -2375,205 +2543,6 @@
         "titre": "Parcours de 8 séances numériques seniors",
         "date_debut": "2026-11-26",
         "lieu": "Espace seniors Barberie",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : \"Défendre l'Ukraine, c'est nous défendre nous-mêmes\", répond Gabriel Attal à Teddy Riner, pour qui \"ce n'est pas notre guerre\"",
-        "resume": "\"Je ne comprends pas qu'on envoie des troupes en Ukraine\", a déclaré le judoka depuis le congrès de l'Association des maires de France, à Paris.",
-        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-lance-dans-la-course-a-l-elysee-david-lisnard-fixe-dans-la-journee-sur-sa-reelection-a-la-tete-de-l-association-des-maires-de-france_8298708.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 25 Nov 2026 17:07:35 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Au moins 470 000 soldats russes sont morts depuis le début de la guerre en Ukraine, selon un nouveau décompte issu de données piratées",
-        "resume": "Une douzaine de médias ont épluché plus en détail les données issues d'un piratage de l'agence nationale des statistiques russe. Leurs évaluations oscillent entre 470 000 et 500 000 morts, voire 700 0",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-470-000-soldats-russes-sont-morts-depuis-le-debut-de-la-guerre-en-ukraine-selon-un-nouveau-decompte-issu-de-donnees-piratees_8299866.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 25 Nov 2026 17:05:18 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Les Etats-Unis annoncent de nouveaux droits de douane contre leurs principaux partenaires commerciaux",
-        "resume": "L'Union européenne a déclaré qu'elle contestait \"fermement\" cette surtaxe décidée par l'administration américaine.",
-        "lien": "https://www.franceinfo.fr/monde/usa/droits-de-douane/les-etats-unis-annoncent-de-nouveaux-droits-de-douane-contre-leurs-principaux-partenaires-commerciaux_8299734.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 25 Nov 2026 16:04:00 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Etudiants, enseignants du supérieur, policiers... A quoi faut-il s'attendre pour la mobilisation de jeudi ?",
-        "resume": "Seules les organisations étudiantes et de l'enseignement supérieur ont appelé à la grève et aux manifestations jeudi. Les fonctionnaires se mobiliseront quant à eux le 1er décembre.",
-        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/etudiants-enseignants-du-superieur-policiers-a-quoi-faut-il-s-attendre-pour-la-mobilisation-de-jeudi_8299044.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 25 Nov 2026 16:47:28 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Les policiers manquent de formation et de moyens pour accueillir les femmes victimes de violences sexuelles",
-        "resume": "La Mission interministérielle pour la protection des femmes publie ce mercredi un rapport qui dresse un bilan accablant des violences dont elles sont victimes.",
-        "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/les-policiers-manquent-de-formation-et-de-moyens-pour-accueillir-les-femmes-victimes-de-violences-sexuelles_8299716.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 25 Nov 2026 16:42:08 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Artex, un général d'agents IA soupçonné d’avoir aidé à pirater la CIA",
-        "resume": "Pour les enquêteurs américains, les pirates informatiques ayant réussi récemment à s'infiltrer sur les serveurs de la CIA se sont servis d’Artex. Un nom qui revient de plus en plus souvent dans des af",
-        "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261125-artex-g%C3%A9n%C3%A9ral-agents-ia-soup%C3%A7onn%C3%A9-avoir-aid%C3%A9-pirater-cia",
-        "date": "Wed, 25 Nov 2026 16:46:05 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Ebola : soigner en zone de guerre",
-        "resume": "C'est la difficile mission des humanitaires déployés dans l'est de la République Démocratique du Congo. Des médecins ont du se réfugier pendant 3 jours dans un hôpital de l'Ituri pour échapper à de vi",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261125-ebola-soigner-en-zone-de-guerre",
-        "date": "Wed, 25 Nov 2026 16:37:32 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "David Lisnard réélu Président de l'Association des maires de France",
-        "resume": "Le maire de Cannes et candidat à l'élection présidentielle, David Lisnard, a annoncé mercredi sa réélection pour un troisième mandat à la tête de l'Association des maires de France (AMF), malgré le \"m",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261125-david-lisnard-r%C3%A9%C3%A9lu-pr%C3%A9sident-de-l-association-des-maires-de-france",
-        "date": "Wed, 25 Nov 2026 16:25:26 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.8,
-        "affiche": "https://image.tmdb.org/t/p/w300/2crlvf4VsSQORysk1A8o2jBUduI.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.884,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.66,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.732,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "ATELIER EMPLOI RETRAITE",
-        "date_debut": "2026-11-25T08:30:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "ATELIER EMPLOI RETRAITE",
-        "date_debut": "2026-11-25T13:00:00+00:00",
-        "lieu": "Agence ANGERS BALZAC",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
-        "date_debut": "2026-11-25T17:30:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "COSSE + SHAKI TAVI",
-        "date_debut": "2026-11-25T19:30:00+00:00",
-        "lieu": "JOKER'S PUB",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Leçon d'architecture -  Transition Ecologique et Bouleversements  Climatiques : Se Préparer au Monde de Demain",
-        "date_debut": "2026-11-26T17:30:00+00:00",
-        "lieu": "Institut Municipal",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Pause-café",
-        "date_debut": "2026-11-25",
-        "lieu": "RIG Malville",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
-        "date_debut": "2026-11-25",
-        "lieu": "Archives Départementales de Loire-Atlantique",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Noël des commerçants",
-        "date_debut": "2026-11-25",
-        "lieu": "Nantes (Centre ville)",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "CAMÉLEONGUE",
-        "date_debut": "2026-11-25",
-        "lieu": "LE CHAT NOIR",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Cadavre exquis (8/11 ans)",
-        "date_debut": "2026-11-25",
-        "lieu": "Musée d'arts de Nantes",
         "ville": "Nantes"
       }
     ]
