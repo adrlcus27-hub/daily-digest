@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-11",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
+        "resume": "Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 11 Dec 2026 22:58:44 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
+        "resume": "\"Les services essentiels demeurent opérationnels et aucune revendication de vol n’a été faite\", précise le cabinet de la ministre de la Santé.",
+        "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 11 Dec 2026 22:11:30 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"A 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+        "resume": "Vendredi 11 décembre, un hommage était ouvert au public à Langlade, dans le Gard, avant les obsèques de Valentin Rey. Le jeune homme de 22 ans a été tué le week-end dernier dans le centre-ville de Nîm",
+        "lien": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 11 Dec 2026 20:21:59 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "L'équipe de France débute tambour battant le tour principal de l'Euro de handball en dominant les Pays-Bas",
+        "resume": "Les Bleues n'ont pas fait de détail pour remporter son premier match de la deuxième phase du championnat d'Europe avec un match dominé de bout en bout contre les Néerlandaises vendredi.",
+        "lien": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-debute-tambour-battant-le-tour-principal-de-l-euro-de-handball-en-dominant-les-pays-bas_8325915.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 11 Dec 2026 22:06:09 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "La doyenne de l'humanité, la Britannique Ethel Caterham, est morte à l'âge de 117 ans et 111 jours",
+        "resume": "Elle s'est éteinte jeudi, \"paisiblement dans son sommeil\", dans la maison de retraite anglaise où elle résidait.",
+        "lien": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 11 Dec 2026 22:52:54 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+        "resume": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu a",
+        "lien": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+        "date": "Fri, 11 Dec 2026 21:35:28 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+        "resume": "À Madagascar, l'ancien président Andry Rajoelina pourrait être jugé pour l'utilisation des fonds de lutte contre le Covid-19 et pour l'opacité de contrats miniers. Jeudi, l'Assemblée nationale a voté ",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
+        "date": "Fri, 11 Dec 2026 21:34:39 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Art contemporain : Mariane Ibrahim, une galeriste qui redessine les frontières de l'art",
+        "resume": "De Seattle à Chicago, de Paris à Mexico, la galeriste franco-somalienne Mariane Ibrahim a construit une aventure artistique et entrepreneuriale internationale. Depuis 2012, elle défend notamment les a",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261211-art-contemporain-mariane-ibrahim-une-galeriste-qui-redessine-les-fronti%C3%A8res-de-l-art",
+        "date": "Fri, 11 Dec 2026 21:16:29 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 7.75,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 7.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.628,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "Scene",
+        "date_sortie": "2026-11-06",
+        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
+        "note": 7.61,
+        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 5.3,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Comment braquer une banque",
+        "date_sortie": "2026-11-10",
+        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
+        "note": 6.384,
+        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "WEBINAIRE - Pourquoi un client achèterait-il vos vins ? Construire une marque qui fait la différence",
+        "date_debut": "2026-12-11T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-11T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "THE LAST RAVE - LE CHABADA - FULLBLAST",
+        "date_debut": "2026-12-12T20:30:00+00:00",
+        "lieu": "Le Chabada",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-15T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
+        "date_debut": "2026-12-17T17:30:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Le Château des Carpathes",
+        "date_debut": "2026-12-11",
+        "lieu": "Mixt, salle Super",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « Architecture (s) et grands ensembles »",
+        "date_debut": "2026-12-11",
+        "lieu": "École nationale supérieure d’architecture - ensa",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Village de Noël au Hangar 24",
+        "date_debut": "2026-12-11",
+        "lieu": "Hangar 24",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Votez pour le nom de la future place du marché de Bellevue !",
+        "date_debut": "2026-12-11",
+        "lieu": "Quartier Grand-Bellevue",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition-vente solidaire au profit d’Helyans",
+        "date_debut": "2026-12-11",
+        "lieu": "Maison de l'Avocat",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "news": [
       {
@@ -2375,174 +2543,6 @@
         "titre": "Exposition « Architecture (s) et grands ensembles »",
         "date_debut": "2026-11-27",
         "lieu": "École nationale supérieure d’architecture - ensa",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : selon Sébastien Lecornu, \"l'absence du budget\" pour 2027 \"nous mènerait dans l'abîme\"",
-        "resume": "Un débat a lieu entre Sébastien Lecornu, David Lisnard et Gérard Larcher au congrès des maires de France, jeudi après-midi.",
-        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-a-l-assemblee-les-republicains-proposent-de-durcir-la-reponse-penale-lors-de-leur-niche-parlementaire_8300802.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 26 Nov 2026 16:02:37 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Un mort, 7 000 tonnes de carburant à bord, pas de traces de marée noire... Ce que l'on sait du naufrage d'un navire au large de l'île espagnole d'Ibiza",
-        "resume": "D'importants moyens ont été déployés par le gouvernement espagnol pour éviter une catastrophe environnementale. Aucun déversement de carburant n'avait été observé jeudi à la mi-journée.",
-        "lien": "https://www.franceinfo.fr/environnement/pollution/naufrages/un-mort-7-000-tonnes-de-carburant-a-bord-pas-de-traces-d-une-maree-noire-ce-que-l-on-sait-du-naufrage-d-un-navire-au-large-de-l-ile-espagnole-d-ibiza_8301408.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 26 Nov 2026 16:56:18 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"J'ai vraiment honte\" : au premier jour de son procès, Emilie König, ex-propagandiste de l'Etat islamique, présente ses excuses \"à toute la nation française\"",
-        "resume": "Présentée par le Parquet national antiterroriste comme une \"véritable égérie\" du groupe jihadiste en Syrie, la Bretonne de 41 ans comparaît jusqu'à lundi devant la cour d'assises spéciale de Paris.",
-        "lien": "https://www.franceinfo.fr/monde/terrorisme-djihadistes/j-ai-vraiment-honte-au-premier-jour-de-son-proces-emilie-konig-ex-propagandiste-de-l-etat-islamique-presente-ses-excuses-a-toute-la-nation-francaise_8301402.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 26 Nov 2026 15:03:34 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "L'Espagnol Pablo Hernandez de Cos va succéder à Christine Lagarde à la tête de la Banque centrale européenne",
-        "resume": "Cet économiste de formation dirige actuellement la Banque des règlements internationaux. Il a été préféré au Néerlandais Klaas Knot.",
-        "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ex-gouverneur-de-la-banque-d-espagne-pablo-hernandez-de-cos-va-succeder-a-christine-lagarde-a-la-tete-de-la-banque-centrale-europeenne_8301510.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 26 Nov 2026 16:36:36 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Mobilisation des étudiants : le cortège s'est élancé à Paris",
-        "resume": "La manifestation est organisée par un collectif composé de syndicats d’étudiants et de personnels de l’enseignement supérieur et de la recherche.",
-        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-les-organisations-veulent-maintenir-la-pression-malgre-le-recul-des-blocages-une-manifestation-prevue-dans-l-apres-midi_8300754.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 26 Nov 2026 15:37:43 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Face à la menace russe, le Royaume-Uni propose des formations de l'Otan à des réservistes",
-        "resume": "Le ministre britannique de la Défense a fait savoir jeudi que l'armée avait pris contact avec des milliers d'anciens militaires pour leur proposer de participer à des formations et exercices de l'Otan",
-        "lien": "https://www.france24.com/fr/europe/20261126-face-menace-russe-royaume-uni-propose-formations-otan-r%C3%A9servistes",
-        "date": "Thu, 26 Nov 2026 16:00:53 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Madagascar : des militantes réclament la légalisation de l'avortement",
-        "resume": "🇲🇬 À Madagascar, l’avortement reste interdit, même en cas de viol, d’inceste ou de danger pour la mère. Chaque année, des milliers de femmes ont recours à des avortements clandestins à risque. Des mil",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-madagascar-des-militantes-r%C3%A9clament-la-l%C3%A9galisation-de-l-avortement",
-        "date": "Thu, 26 Nov 2026 15:37:04 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Propos antisémites : Bardella tente se dit victime de \"persécution\" par \"certains médias\"",
-        "resume": "Le président du Rassemblement national, Jordan Bardella affirme que les nouveaux propos antisémites révélés par Médiapart et Le Monde \"ne correspondent ni à mes idées, ni à mes valeurs, ni à mes convi",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-bardella-tente-se-dit-victime-de-pers%C3%A9cution-par-certains-m%C3%A9dias",
-        "date": "Thu, 26 Nov 2026 15:25:11 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.802,
-        "affiche": "https://image.tmdb.org/t/p/w300/2crlvf4VsSQORysk1A8o2jBUduI.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.89,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ramayana : L'avènement d'une légende",
-        "date_sortie": "2026-11-06",
-        "synopsis": "Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la voie à de nouveaux dé",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.617,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Godzilla Minus Zero",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus",
-        "note": 7.7,
-        "affiche": "https://image.tmdb.org/t/p/w300/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"
-      },
-      {
-        "titre": "Scrooge",
-        "date_sortie": "2026-11-11",
-        "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que ",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Leçon d'architecture -  Transition Ecologique et Bouleversements  Climatiques : Se Préparer au Monde de Demain",
-        "date_debut": "2026-11-26T17:30:00+00:00",
-        "lieu": "Institut Municipal",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-11-27T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "CHARLES DE GOAL",
-        "date_debut": "2026-11-27T20:00:00+00:00",
-        "lieu": "JOKER'S PUB",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Elmer Food Beat + In Coach",
-        "date_debut": "2026-11-28T19:30:00+00:00",
-        "lieu": "Le Chabada",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-01T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-11-26",
-        "lieu": "Maison du don",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
-        "date_debut": "2026-11-26",
-        "lieu": "Place du Commerce et Place Royale",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Visite guidée",
-        "date_debut": "2026-11-26",
-        "lieu": "Nantes (Centre ville)",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-11-26",
-        "lieu": "Place de la Monnaie",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Parcours de 8 séances numériques seniors",
-        "date_debut": "2026-11-26",
-        "lieu": "Espace seniors Barberie",
         "ville": "Nantes"
       }
     ]
