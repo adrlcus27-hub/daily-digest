@@ -1,5 +1,183 @@
 [
   {
+    "date": "2026-12-15",
+    "news": [
+      {
+        "source": "France 24 - International",
+        "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+        "resume": "En réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu'elle comptait réviser sa stratégie de défense nucléaire. La veille,",
+        "lien": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
+        "date": "Mon, 14 Dec 2026 23:30:34 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+        "resume": "En RDC, Félix Tshisekedi a abordé les grands défis du pays dans son discours annuel : insécurité, vie chère et pénuries de carburants, sur fond de tensions politiques.\n \nEn Côte d’Ivoire, des organisa",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+        "date": "Mon, 14 Dec 2026 23:13:51 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+        "resume": "Un juge américain a rejeté lundi des poursuites contre l'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d'avoir fait fuiter des informations classée",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
+        "date": "Mon, 14 Dec 2026 23:10:15 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "G20 : Donald Trump peut-il changer les règles du jeu ?",
+        "resume": "Les dirigeants des principales puissances économiques mondiales sont réunis à Miami pour deux jours, à l'occasion du G20. Un rendez-vous organisé cette année sous la présidence de Donald Trump dans un",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu",
+        "date": "Mon, 14 Dec 2026 23:06:01 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+        "resume": "Invité par Donald Trump à s'exprimer par visioconférence au sommet du G20 lundi, le président russe Vladimir Poutine a défendu sa guerre en Ukraine en invoquant le droit à l'autodétermination des russ",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+        "date": "Mon, 14 Dec 2026 22:51:05 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 7.805,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 6.909,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.604,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 5.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Comment braquer une banque",
+        "date_sortie": "2026-11-10",
+        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
+        "note": 6.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
+      },
+      {
+        "titre": "Wildwood : La prophétie de la forêt",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
+        "note": 8.277,
+        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Electric Fantasy",
+        "artiste": "Pierre Schott",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Thunk",
+        "artiste": "Jim Moginie",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Аудионаркотики. Часть 2",
+        "artiste": "Еперный театор",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Through Lines",
+        "artiste": "Skye Peterson",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Det Karolinska Arvet",
+        "artiste": "Karolinerna",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-15T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
+        "date_debut": "2026-12-17T17:30:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Dernier appel - Les aventures de Gaspard et Gustave",
+        "date_debut": "2026-12-17T18:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-18T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Musiques de ballets",
+        "date_debut": "2026-12-18T19:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Le Cinématographe rouvre au public !",
+        "date_debut": "2026-12-15",
+        "lieu": "Cinématographe (Le)",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Faites du bruit !",
+        "date_debut": "2026-12-15",
+        "lieu": "Conservatoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-15",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition flash « Le nouveau mobilier du chœur de Sainte-Madeleine », Guillaume Jezy",
+        "date_debut": "2026-12-15",
+        "lieu": "Passage Sainte-Croix",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — CHANTENAY - Salle de l'Égalité, Nantes",
+        "date_debut": "2026-12-15",
+        "lieu": "CHANTENAY - Salle de l'Égalité",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "news": [
       {
@@ -2375,205 +2553,6 @@
         "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
         "date_debut": "2026-11-30",
         "lieu": "Place du Commerce et Place Royale",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
-        "resume": "La campagne du RN est marquée par des accusations visant son président Jordan Bardella, soupçonné d'être l'auteur d'écrits antisémites, et par des révélations sur de possibles \"fuites\" au profit du pa",
-        "lien": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 29 Nov 2026 14:45:49 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Elections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
-        "resume": "En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée",
-        "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 29 Nov 2026 13:53:52 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Les Français sont prêts et ça va être rude\" : en Afrique du Sud, les fans de rugby s'attendent à un match intense lors de la finale du Championnat des nations",
-        "resume": "Les Springboks dominent la planète sans partage depuis presqu'une dizaine d'années. Mais dans la capitale sud-africaine, la tension est palpable chez les supporters avant la rencontre prévue dimanche ",
-        "lien": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/les-francais-sont-prets-et-ca-va-etre-rude-en-afrique-du-sud-les-fans-de-rugby-s-attendent-a-un-match-intense-lors-de-la-finale-du-championnat-des-nations_8304999.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 29 Nov 2026 10:09:06 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
-        "resume": "Une autopsie a été menée vendredi, a annoncé le parquet de Nanterre, qui attend les résultats des expertises toxicologiques.",
-        "lien": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 29 Nov 2026 13:29:10 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
-        "resume": "\"Les pertes ont été très importantes\" en raison notamment des canicules durant l'été, déplore Cyril Pogu, maraîcher et président de Légumes de France, dimanche sur franceinfo. Les négociations commerc",
-        "lien": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html#xtor=RSS-3-[lestitres]",
-        "date": "Sun, 29 Nov 2026 15:48:54 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Championnat des nations : le XV de France affronte les Springboks sur un gazon anglais",
-        "resume": "Bleus et Springboks ne se quittent plus : deux semaines après la victoire du XV de France face aux doubles champions du monde en titre, les deux équipes se retrouvent ce dimanche 29 novembre, en final",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-championnat-des-nations-le-xv-de-france-affronte-les-springboks-sur-un-gazon-anglais",
-        "date": "Sun, 29 Nov 2026 14:40:41 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Élections législatives en Espagne : les enjeux du scrutin",
-        "resume": "Les Espagnols ont commencé à voter ce dimanche 29 novembre pour des élections législatives appelées à accorder un nouveau mandat au Premier ministre socialiste Pedro Sanchez, l'un des derniers dirigea",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-enjeux-du-scrutin",
-        "date": "Sun, 29 Nov 2026 14:34:10 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Rugby en direct : suivez les retrouvailles explosives entre les Bleus et les Springboks",
-        "resume": "Deux semaines après la victoire du XV de France face aux Sud-Africains, doubles champions du monde en titre, les deux équipes se retrouvent dimanche sur le gazon anglais de Twickenham, en finale du pr",
-        "lien": "https://www.france24.com/fr/sports/20261129-rugby-en-direct-suivez-les-retrouvailles-explosives-entre-les-bleus-et-les-springboks",
-        "date": "Sun, 29 Nov 2026 14:16:03 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymit",
-        "note": 7.715,
-        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.904,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Billie, à la croisée des mondes",
-        "date_sortie": "2026-11-25",
-        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
-        "note": 6.412,
-        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
-      },
-      {
-        "titre": "Wicker",
-        "date_sortie": "2026-10-21",
-        "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle dé",
-        "note": 7.5,
-        "affiche": "https://image.tmdb.org/t/p/w300/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"
-      },
-      {
-        "titre": "Ghost Soldier",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, ",
-        "note": 8.7,
-        "affiche": "https://image.tmdb.org/t/p/w300/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Shine Bright Like a Demon",
-        "artiste": "Antivote",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "An Unfolding of Miracles",
-        "artiste": "Nick Fletcher",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "ack Brymer Rediscovered: Brahms, Schubert, Schumann, Hurlstone & Stanford",
-        "artiste": "Jack Brymer",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "News Flash!",
-        "artiste": "Desperate Electric",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-01T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Journée technique valorisation de la laine de mouton (49)",
-        "date_debut": "2026-12-02T09:00:00+00:00",
-        "lieu": "Chambre d'agriculture Pays de la Loire (siège social), Angers (49)",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-04T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Concert de Noël",
-        "date_debut": "2026-12-06T16:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-08T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Village de Noël au Hangar 24",
-        "date_debut": "2026-11-29",
-        "lieu": "Hangar 24",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Noël au Château – Les vitrines de Noël",
-        "date_debut": "2026-11-29",
-        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "MERLIN, les nouvelles aventures",
-        "date_debut": "2026-11-29",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Premier Artifice",
-        "date_debut": "2026-11-29",
-        "lieu": "Parc des Chantiers",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Petit Marché de l'Art #34",
-        "date_debut": "2026-11-29",
-        "lieu": "Galerie le Rayon Vert",
         "ville": "Nantes"
       }
     ]
