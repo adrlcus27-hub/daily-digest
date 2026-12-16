@@ -4,6 +4,174 @@
     "news": [
       {
         "source": "France Info - À la Une",
+        "titre": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+        "resume": "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"sca",
+        "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 16 Dec 2026 17:17:28 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
+        "resume": "Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 16 Dec 2026 17:22:24 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
+        "resume": "Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.",
+        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 16 Dec 2026 16:32:00 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
+        "resume": "Cet accord de libre-échange \"marque le début d'un âge d'or dans nos relations\", a salué le Premier ministre indien, Narendra Modi, à Bruxelles.",
+        "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 16 Dec 2026 17:24:25 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le ministère de l'Education nationale prépare un décret pour modifier le cadre des conseils de discipline, trois mois après le début de la mobilisation lycéenne",
+        "resume": "Ce projet de décret prévoit d'accorder plus de pouvoir aux représentants du ministère à l'échelon départemental, un texte vivement critiqué par plusieurs syndicats du secteur.",
+        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-ministere-de-l-education-nationale-prepare-un-decret-pour-modifier-le-cadre-des-conseils-de-discipline-trois-mois-apres-le-debut-de-la-mobilisation-lyceenne_8332098.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 16 Dec 2026 16:53:24 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Au Brésil, cette minuscule pieuvre prend les déchets plastiques pour maison",
+        "resume": "Au Brésil, des pieuvres naines élisent domicile dans des bouteilles en plastique. À cause de la pollution marine, les coquilles naturelles dans lesquelles elles se logent habituellement se font rares.",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
+        "date": "Wed, 16 Dec 2026 16:20:20 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
+        "resume": "Israël a annoncé, mercredi, la mort de deux Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélie",
+        "lien": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
+        "date": "Wed, 16 Dec 2026 16:20:05 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Timothée Chalamet en tyran et Zendaya en rebelle trahie dans le troisième et ultime volet de \"Dune\"",
+        "resume": "Pour cette dernière émission cinéma de l’année, Nina Masson et Thomas Baurez reviennent sur quatre films qui témoignent de toute la vitalité du septième art. À commencer par le troisième et ultime vol",
+        "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
+        "date": "Wed, 16 Dec 2026 16:04:26 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 7.01,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 6.832,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.597,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 6.9,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Wildwood : La prophétie de la forêt",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
+        "note": 8.281,
+        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
+      },
+      {
+        "titre": "Comment braquer une banque",
+        "date_sortie": "2026-11-10",
+        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
+        "note": 6.705,
+        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
+        "date_debut": "2026-12-17T17:30:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Dernier appel - Les aventures de Gaspard et Gustave",
+        "date_debut": "2026-12-17T18:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-18T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Musiques de ballets",
+        "date_debut": "2026-12-18T19:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
+        "date_debut": "2026-12-19T08:30:00+00:00",
+        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "LA GUERRE DES EMEUS",
+        "date_debut": "2026-12-16",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Animation enfants – Ça sent bon ici !",
+        "date_debut": "2026-12-16",
+        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Petit Marché de l'Art #34",
+        "date_debut": "2026-12-16",
+        "lieu": "Galerie le Rayon Vert",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Votez pour le nom de la future place du marché de Bellevue !",
+        "date_debut": "2026-12-16",
+        "lieu": "Quartier Grand-Bellevue",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition Le Muséum au fil du temps",
+        "date_debut": "2026-12-16",
+        "lieu": "Place de la Monnaie",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "news": [
+      {
+        "source": "France Info - À la Une",
         "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
         "resume": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à",
         "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
@@ -2354,205 +2522,6 @@
         "titre": "Village de Noël au Hangar 24",
         "date_debut": "2026-12-03",
         "lieu": "Hangar 24",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
-        "resume": "Les deux thèmes les plus évoqués par les principaux candidats à la présidentielle, à quatre mois du premier tour, sont l'emploi et les inégalités.",
-        "lien": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 01 Dec 2026 18:07:57 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
-        "resume": "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborate",
-        "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 01 Dec 2026 17:08:33 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
-        "resume": "Les enquêteurs ont repris mardi des fouilles censées durer \"plusieurs jours\", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée",
-        "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 01 Dec 2026 19:34:57 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Les gens se sont habitués\" : pourquoi une arrivée de Vox au pouvoir n'est plus taboue en Espagne, cinquante ans après la fin du franquisme",
-        "resume": "Sans majorité absolue à l'issue des législatives, les conservateurs devraient s'allier avec la formation d'extrême droite pour remplacer le socialiste Pedro Sanchez au pouvoir.",
-        "lien": "https://www.franceinfo.fr/monde/espagne/les-gens-se-sont-habitues-pourquoi-une-arrivee-de-vox-au-pouvoir-n-est-plus-taboue-en-espagne-cinquante-ans-apres-la-fin-du-franquisme_8309316.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 01 Dec 2026 18:22:28 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-        "resume": "Le Premier ministre évoquera lors du Conseil des ministres, mercredi, \"la perspective d'engager la responsabilité du gouvernement\" pour adopter le budget 2027.",
-        "lien": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 01 Dec 2026 23:46:36 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth",
-        "resume": "Le gouvernement libanais a intensifié mardi sa pression sur le Hezbollah, en annonçant le renvoi de l'affaire des explosifs dits de Dahr el-Baïdar (saisis début octobre) devant le Conseil de justice. ",
-        "lien": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
-        "date": "Tue, 01 Dec 2026 23:34:51 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
-        "resume": "Septième fortune mondiale selon Forbes, Warren Buffett \"s'est éteint paisiblement\" mardi à l'âge de 96 ans, selon un communiqué de son entreprise Berkshire Hathaway. Réputé pour ses investissements fr",
-        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
-        "date": "Tue, 01 Dec 2026 23:25:26 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
-        "resume": "Devant la Chambre des représentants, le cofondateur et dirigeant de Nvidia Jensen Huang doit dévoiler les dessous de sa relation extraconjugale avec Alice Huang, fondatrice et ex-dirigeante de Megaspe",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine",
-        "date": "Tue, 01 Dec 2026 23:03:49 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.662,
-        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.403,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.913,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Clayface",
-        "date_sortie": "2026-10-21",
-        "synopsis": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre",
-        "note": 7.4,
-        "affiche": "https://image.tmdb.org/t/p/w300/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg"
-      },
-      {
-        "titre": "Billie, à la croisée des mondes",
-        "date_sortie": "2026-11-25",
-        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
-        "note": 6.433,
-        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
-      },
-      {
-        "titre": "Wicker",
-        "date_sortie": "2026-10-21",
-        "synopsis": "Mise au ban de son village, une pêcheuse solitaire commande au vannier local un mari en osier. Cet époux improbable se révèle doté d’une sensibilité et de talents qui dépassent toutes ses attentes. À son contact, elle dé",
-        "note": 7.548,
-        "affiche": "https://image.tmdb.org/t/p/w300/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 1",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Journée technique valorisation de la laine de mouton (49)",
-        "date_debut": "2026-12-02T09:00:00+00:00",
-        "lieu": "Chambre d'agriculture Pays de la Loire (siège social), Angers (49)",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-04T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Concert de Noël",
-        "date_debut": "2026-12-06T16:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-08T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T14:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Un Jardin merveilleux",
-        "date_debut": "2026-12-02",
-        "lieu": "Médiathèque Luce Courville",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-12-02",
-        "lieu": "Maison du don",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Jeu-concours de Noël – Venez faire briller les étoiles de la rue Rubens !",
-        "date_debut": "2026-12-02",
-        "lieu": "Rue Rubens",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Hivernage à Symbiose",
-        "date_debut": "2026-12-02",
-        "lieu": "Serre symbiose",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Les contes Bafia, de Simon Nwambeben",
-        "date_debut": "2026-12-02",
-        "lieu": "Bibliothèque Bellevue",
         "ville": "Nantes"
       }
     ]
