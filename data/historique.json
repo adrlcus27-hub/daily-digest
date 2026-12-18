@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-18",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Je suis là pour vous aider\" : l'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
+        "resume": "L'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi.",
+        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 18 Dec 2026 11:50:38 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
+        "resume": "L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges, à l'occasion d'une nouvelle journée de manifestation samedi.",
+        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 18 Dec 2026 10:46:00 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Mort de William Sheller : six chansons inoubliables de l'orfèvre de la chanson française",
+        "resume": "Si son plus grand succès restera \"Un homme heureux\", William Sheller a écrit, composé et interprété des dizaines de chansons qui ont marqué la mémoire collective.",
+        "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 18 Dec 2026 11:21:16 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Attentat de la basilique de Nice : la perpétuité réelle requise en appel contre Brahim Aouissaoui",
+        "resume": "La perpétuité réelle a été requise par l'avocate générale vendredi devant la cour d'assises spéciale de Paris, au dernier jour du procès en appel de l'attentat de la basilique Notre-Dame de Nice. L'in",
+        "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/attentat-de-la-basilique-de-nice-la-perpetuite-reelle-requise-en-appel-contre-brahim-aouissaoui_8334891.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 18 Dec 2026 11:54:13 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
+        "resume": "Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée.",
+        "lien": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 18 Dec 2026 11:24:15 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Mobilisation du 19 décembre : un système de sécurité massif incompris des syndicats",
+        "resume": "La coordination des gilets jaunes, des organisations de jeunesse ou encore Solidaires et la CGT Paris appellent à manifester ce samedi 19 décembre. Un dispositif de sécurité massif de 70 000 policiers",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
+        "date": "Fri, 18 Dec 2026 11:42:07 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Républicains et Démocrates réunis dans l'affaire Epstein : le Congrès annule le veto de Trump",
+        "resume": "En votant pour outrepasser le veto de Donald Trump sur la loi liée à l'affaire Epstein, le Congrès a infligé un cinglant désaveu au chef de l'État ce jeudi 17 décembre. Après le vote à 415 voix pour e",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-r%C3%A9publicains-et-d%C3%A9mocrates-r%C3%A9unis-dans-l-affaire-epstein-le-congr%C3%A8s-annule-le-veto-de-trump",
+        "date": "Fri, 18 Dec 2026 11:39:19 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le musée d'Oli : \"je voulais rendre hommage à mes débuts, à l'ordinaire, à la famille\"",
+        "resume": "Le Grand Palais accueille \"Le Musée Imaginaire d’Oli\", conçu par l'artiste et musicien, de son vrai nom Olivio Laurentino Ordoñez, avec la complicité de Jérôme Sans. L'idée du rappeur est avant tout d",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
+        "date": "Fri, 18 Dec 2026 11:34:32 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.8,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 7.2,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.579,
+        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
+      },
+      {
+        "titre": "I Play Rocky",
+        "date_sortie": "2026-12-23",
+        "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylve",
+        "note": 8.18,
+        "affiche": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"
+      },
+      {
+        "titre": "2 Aile Arasında",
+        "date_sortie": "2026-12-03",
+        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+        "note": 6.769,
+        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
+      },
+      {
+        "titre": "Wildwood : La prophétie de la forêt",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
+        "note": 8.3,
+        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-18T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Musiques de ballets",
+        "date_debut": "2026-12-18T19:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
+        "date_debut": "2026-12-19T08:30:00+00:00",
+        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2026-12-20T09:00:00+00:00",
+        "lieu": "Départ du parcours « Destination Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-22T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Duel des Patrons",
+        "date_debut": "2026-12-18",
+        "lieu": "Mystère Comedy Club",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Maboul de Noël 2026",
+        "date_debut": "2026-12-18",
+        "lieu": "Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-18",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Festival Attention Deficit Disorder 2026",
+        "date_debut": "2026-12-18",
+        "lieu": "Zoo centre d'art contemporain",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Charles-Henry - Infréquentable",
+        "date_debut": "2026-12-18",
+        "lieu": "La Compagnie du Café-Théâtre",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "news": [
       {
@@ -2354,205 +2522,6 @@
         "titre": "Marché de Noël et animations",
         "date_debut": "2026-12-05",
         "lieu": "salle polyvalente",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a lieu à Paris",
-        "resume": "Cette marche citoyenne, au départ de la place de la République et à destination de celle de la Bastille, est initiée par la mère et les deux sœurs du jeune homme de 26 ans, tué dans l'attaque.",
-        "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 04 Dec 2026 15:17:09 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Guerre en Ukraine : la Russie estime qu'une participation européenne aux pourparlers serait \"problématique\"",
-        "resume": "Le Kremlin s'est ému jeudi de la diffusion d'une prétendue transcription d'un échange entre le président français Emmanuel Macron et le chef du gouvernement britannique Andy Burnham. L'Elysée a qualif",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 04 Dec 2026 14:01:59 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Malgré un nouveau record du monde de Léon Marchand, les Français prennent l'argent sur le relais 4x200 mètres nage libre aux Mondiaux en petit bassin",
-        "resume": "Le quadruple champion olympique, Maxime Grousset, Sauveur Cristofini et Roman Fuchs ont été seulement battus par les Américains, vendredi.",
-        "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/malgre-un-nouveau-record-du-monde-de-leon-marchand-les-francais-prennent-l-argent-sur-le-relais-4x200-metres-nage-libre-aux-mondiaux-en-petit-bassin_8314239.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 04 Dec 2026 14:36:19 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Qu'est-ce que le virus respiratoire syncytial, cette maladie très contagieuse qui fait revenir le masque dans les hôpitaux parisiens et normands ?",
-        "resume": "Le VRS, qui provoque le plus souvent des symptômes légers chez l'adulte, est à l'origine de la bronchiolite chez les nourrissons et peut entraîner des complications respiratoires graves chez les plus ",
-        "lien": "https://www.franceinfo.fr/sante/qu-est-ce-que-le-virus-respiratoire-syncytial-cette-maladie-tres-contagieuse-qui-fait-revenir-le-masque-dans-les-hopitaux-parisiens-et-normands_8313942.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 04 Dec 2026 14:35:56 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
-        "resume": "Quelques dizaines de militants ont chahuté le déplacement du président du Rassemblement national.",
-        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 04 Dec 2026 13:01:26 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Une nouvelle génération de munitions russes low-cost inquiète l’Ukraine",
-        "resume": "Dan-T, Filin, ou encore Geran-5… En Ukraine, ces noms sont sur toutes les lèvres. Petites, rapides et peu coûteuses, ces nouvelles munitions russes sont spécialement conçues pour déborder les défenses",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-une-nouvelle-g%C3%A9n%C3%A9ration-de-munitions-russes-low-cost-inqui%C3%A8te-l-ukraine",
-        "date": "Fri, 04 Dec 2026 14:19:02 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "20 ans de France 24 : avec le JTA, \"nous parlons des Africains et aux Africains\"",
-        "resume": "Pour célébrer les 20 ans de France 24, les journalistes Meriem Amellal et Fatimata Wane, présentatrices du Journal de l'Afrique, reviennent sur l'évolution de ce rendez-vous majeur de la chaîne, leurs",
-        "lien": "https://www.france24.com/fr/afrique/20261204-20-ans-de-france-24-avec-le-jta-nous-parlons-des-africains-et-aux-africains",
-        "date": "Fri, 04 Dec 2026 14:17:29 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "\"Fil écarlate\" : une barrière construite par Israël en Cisjordanie entrave les Palestiniens",
-        "resume": "Israël est en train de construire une barrière dans le nord de la vallée du Jourdain, en Cisjordanie occupée. Habitants et activistes dénoncent un projet coupant de facto l’accès à plusieurs milliers ",
-        "lien": "https://www.france24.com/fr/moyen-orient/20261204-fil-%C3%A9carlate-barri%C3%A8re-isra%C3%ABl-cisjordanie-entrave-palestiniens-colonies",
-        "date": "Fri, 04 Dec 2026 14:09:42 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.66,
-        "affiche": "https://image.tmdb.org/t/p/w300/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.413,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Billie, à la croisée des mondes",
-        "date_sortie": "2026-11-25",
-        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
-        "note": 6.453,
-        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 6.915,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Ghost Soldier",
-        "date_sortie": "2026-11-04",
-        "synopsis": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, ",
-        "note": 8.521,
-        "affiche": "https://image.tmdb.org/t/p/w300/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"
-      },
-      {
-        "titre": "Obsession",
-        "date_sortie": "2026-05-13",
-        "synopsis": "Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lui… jusqu’à l’obsessi",
-        "note": 8.153,
-        "affiche": "https://image.tmdb.org/t/p/w300/mDCR1frpUvGfIKksuM440VLb7X9.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Dvorak Slavonic Dances - Brahms Hungarian Dances - Reiner Vienna Philharmonic (Redux)",
-        "artiste": "Fritz Reiner",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Living Free (Live Manchester '75)",
-        "artiste": "Don McLean",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Broken Dreams",
-        "artiste": "Siska",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "ЖЗЛ",
-        "artiste": "Lacerate",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-04T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Concert de Noël",
-        "date_debut": "2026-12-06T16:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-08T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T14:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T18:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Exposition « Architecture (s) et grands ensembles »",
-        "date_debut": "2026-12-04",
-        "lieu": "École nationale supérieure d’architecture - ensa",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "4 regards sur la Moldavie",
-        "date_debut": "2026-12-04",
-        "lieu": "Maison de l'Europe - Europa Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Noël au Château – Grandir comme la rivière",
-        "date_debut": "2026-12-04",
-        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Monsieur Malaussène au théâtre",
-        "date_debut": "2026-12-04",
-        "lieu": "Théâtre de la rue de belleville",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-12-04",
-        "lieu": "Place de la Monnaie",
         "ville": "Nantes"
       }
     ]
