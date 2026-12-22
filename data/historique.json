@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-22",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?",
+        "resume": "Cette haute responsable, entrée à l'ONU en 1989, ne doit rester en poste que durant deux mois, en attendant que les Etats s'entendent sur le nom du successeur d'Antonio Guterres.",
+        "lien": "https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 22 Dec 2026 13:13:01 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
+        "resume": "La Cnil (Commission nationale de l'informatique et des libertés) a signalé lundi une intensification des violations de données personnelles. L'occasion aussi de redonner les bons conseils pour protége",
+        "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-rappelle-les-bonnes-pratiques-a-adopter-en-cas-de-fuite-de-donnees-personnelles_8340017.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 22 Dec 2026 13:32:36 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
+        "resume": "Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.",
+        "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 22 Dec 2026 11:01:42 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci accueille Raphaël Glucksmann à Marseille",
+        "resume": "Lundi, l'élu marseillais a quitté le parti des Ecologistes, contestant le soutien à la candidature de Jean-Luc Mélenchon. \"Jamais je ne pourrai militer pour La France insoumise\", a-t-il martelé.",
+        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 22 Dec 2026 14:24:16 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
+        "resume": "Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en ",
+        "lien": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
+        "date": "Tue, 22 Dec 2026 11:03:02 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
+        "resume": "🇱🇾 Saddam Haftar succède à son père à la tête de l’Armée nationale libyenne. À environ 35 ans, il devient un acteur clé de l’avenir politique de la Libye, divisée en deux depuis la crise qui a suivi l",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+        "date": "Tue, 22 Dec 2026 12:51:11 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
+        "resume": "Mi-décembre, un député du Rassemblement national a relayé sur Facebook un tableau censé recenser 15 membres du régime de Vichy issus des rangs de la gauche française. Mais un seul d'entre eux était en",
+        "lien": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
+        "date": "Tue, 22 Dec 2026 12:45:23 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+        "resume": "Dans le sillage du scandale Nvidia, le Congrès américain a adopté un projet de loi pour durcir les contrôles sur les exportations de puces cruciales pour l'IA, au risque de provoquer des représailles ",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+        "date": "Tue, 22 Dec 2026 12:37:11 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.617,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 7.429,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.58,
+        "affiche": "https://image.tmdb.org/t/p/w300/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg"
+      },
+      {
+        "titre": "I Play Rocky",
+        "date_sortie": "2026-12-23",
+        "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylve",
+        "note": 8.036,
+        "affiche": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"
+      },
+      {
+        "titre": "Le Chat Chapeauté",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public,",
+        "note": 7.1,
+        "affiche": "https://image.tmdb.org/t/p/w300/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"
+      },
+      {
+        "titre": "Paper Tiger",
+        "date_sortie": "2026-11-25",
+        "synopsis": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et",
+        "note": 7.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/iceyq180BysRLlB8s1rf8r5wqin.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-22T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-25T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2026-12-27T09:00:00+00:00",
+        "lieu": "Départ du parcours « Tour du centre d'Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Visio Opportunités du moment - Angers Capucins",
+        "date_debut": "2026-12-29T13:00:00+00:00",
+        "lieu": "Agence ANGERS CAPUCINS",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
+        "date_debut": "2026-12-22",
+        "lieu": "Place du Commerce et Place Royale",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Voyage en Hiver 2026 – Noël place du Bouffay",
+        "date_debut": "2026-12-22",
+        "lieu": "Place du Bouffay",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Kevin Robin - N°5 chips",
+        "date_debut": "2026-12-22",
+        "lieu": "La Compagnie du Café-Théâtre",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "MERLIN, les nouvelles aventures",
+        "date_debut": "2026-12-22",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Tambouille & Bouillon (de fête)!",
+        "date_debut": "2026-12-22",
+        "lieu": "TNT - Terrain Neutre Théâtre",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "news": [
       {
@@ -2292,174 +2460,6 @@
         "titre": "Festival ExtrAnimation 2026",
         "date_debut": "2026-12-09",
         "lieu": "Nantes et communes de la métropole",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
-        "resume": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de ",
-        "lien": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 08 Dec 2026 17:21:07 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Comment la régulation des appels au Samu a-t-elle évolué ces dernières années ?",
-        "resume": "Les parents de Morgane, une étudiante de 28 ans morte en avril dernier, à Grenoble, ont déposé une plainte contre X pour homicide involontaire. Son appel de détresse au 15 n'avait pas donné lieu à une",
-        "lien": "https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 08 Dec 2026 17:45:15 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
-        "resume": "Dans une vidéo publiée sur ses réseaux sociaux, la candidate du RN énumère une série de mesures qu'elle entend mettre en oeuvre dès son arrivée au pouvoir.",
-        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 08 Dec 2026 14:24:08 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman : The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
-        "resume": "Frank Miller a aussi produit des œuvres marquantes comme \"300\", également adaptée au cinéma dans les années 2000.",
-        "lien": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 08 Dec 2026 17:51:27 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"On a l'impression de voir le ciel avec des yeux superpuissants\" : que montrent les premières images du nouveau télescope spatial de la Nasa ?",
-        "resume": "L'agence spatiale américaine a publié, lundi soir, un aperçu de ce que cet appareil à plus de 4 milliards de dollars a déjà réussi à capturer. Le patron de la Nasa s'est félicité de ces clichés qualif",
-        "lien": "https://www.franceinfo.fr/sciences/astronomie/on-a-l-impression-de-voir-le-ciel-avec-des-yeux-superpuissants-que-montrent-les-premieres-images-du-nouveau-telescope-spatial-de-la-nasa_8319798.html#xtor=RSS-3-[lestitres]",
-        "date": "Tue, 08 Dec 2026 18:00:03 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
-        "resume": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe",
-        "lien": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
-        "date": "Tue, 08 Dec 2026 17:33:11 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Sébastien Lecornu engage un 49.3 sur le budget de la Sécurité sociale",
-        "resume": "49.3, le retour. \n \nLe Premier ministre Sébastien Lecornu a dégainé mardi 8 décembre le premier 49.3 d'une longue série. Objectif : faire adopter les budgets de l'État et de la Sécurité sociale avant ",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale",
-        "date": "Tue, 08 Dec 2026 17:33:03 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Kenya : La Haute Cour annule un accord de santé signé avec les États-Unis",
-        "resume": "L’accord de 2,5 milliards de dollars signé avec les États-Unis en décembre 2025 devait financer des projets dans la santé au Kenya. Selon la Haute cour, le processus qui a mené à sa signature par Nair",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-kenya-la-haute-cour-annule-un-accord-de-sant%C3%A9-sign%C3%A9-avec-les-%C3%A9tats-unis",
-        "date": "Tue, 08 Dec 2026 16:46:09 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 7.667,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.62,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "Scene",
-        "date_sortie": "2026-11-06",
-        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
-        "note": 7.7,
-        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
-      },
-      {
-        "titre": "You Can See Everything",
-        "date_sortie": "2026-12-01",
-        "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite u",
-        "note": 8.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"
-      },
-      {
-        "titre": "Hope",
-        "date_sortie": "2026-10-28",
-        "synopsis": "Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un tigre errant serait r",
-        "note": 7.01,
-        "affiche": "https://image.tmdb.org/t/p/w300/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"
-      },
-      {
-        "titre": "Billie, à la croisée des mondes",
-        "date_sortie": "2026-11-25",
-        "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèg",
-        "note": 6.47,
-        "affiche": "https://image.tmdb.org/t/p/w300/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-08T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T14:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T18:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BPREA à distance",
-        "date_debut": "2026-12-10T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BP REA à distance",
-        "date_debut": "2026-12-10T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "LE FILIP \"Tapage Nocturne\"",
-        "date_debut": "2026-12-08",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Epicerie solidaire \"Le Comptoir d'Halvêque\"",
-        "date_debut": "2026-12-08",
-        "lieu": "salle des 4 carrés",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-12-08",
-        "lieu": "Place de la Monnaie",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
-        "date_debut": "2026-12-08",
-        "lieu": "Archives Départementales de Loire-Atlantique",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – We Rise by Lifting Others",
-        "date_debut": "2026-12-08",
-        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
         "ville": "Nantes"
       }
     ]
