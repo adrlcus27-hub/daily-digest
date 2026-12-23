@@ -1,5 +1,198 @@
 [
   {
+    "date": "2026-12-23",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "On vous raconte 96 anecdotes que vous ignorez sans doute sur Clint Eastwood, géant du cinéma mort à 96 ans",
+        "resume": "L'acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi, a annoncé une agente de la famille.",
+        "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/on-vous-revele-96-anecdotes-que-vous-ignorez-sans-doute-sur-clint-eastwood-geant-d-hollywood-mort-a-96-ans_8341205.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 23 Dec 2026 11:09:55 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
+        "resume": "Le géant du cinéma américain, mort mardi à l'âge de 96 ans, a également marqué les esprits en raison de ses prises de position politiques.",
+        "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 23 Dec 2026 12:32:00 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
+        "resume": "Thierry Frémaux a salué la mémoire d'une \"des plus grandes légendes de Hollywood\".",
+        "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 23 Dec 2026 13:30:18 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Mort de Clint Eastwood : treize films culte de la carrière de l'acteur et du réalisateur",
+        "resume": "Connu pour tenir ses délais et ses budgets, capable de travailler avec la même rigueur sur un thriller d’action ou un scénario beaucoup plus intimiste, Clint Eastwood était peut-être le dernier représ",
+        "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-onze-films-culte-de-la-carriere-de-l-acteur-et-du-realisateur_8341196.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 23 Dec 2026 13:45:16 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Clint Eastwood, légende du cinéma américain, est mort à l'âge de 96 ans",
+        "resume": "Chasseur de primes au regard azur chez Sergio Leone, incarnation de l'inspecteur le plus trouble du cinéma chez Don Siegel ou réalisateur de films très personnels, Clint Eastwood est pour toujours ins",
+        "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 23 Dec 2026 10:24:56 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Sénégal : l'accord du FMI salué par le Président et critiqué par l'Assemblée nationale",
+        "resume": "🇸🇳 Le FMI valide un prêt de 2,2 milliards de dollars pour le Sénégal. L’accord vise à aider le pays à sortir d’une crise économique qui dure depuis deux ans. Un accord contesté par Ousmane Sonko qui d",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-du-fmi-salu%C3%A9-par-le-pr%C3%A9sident-et-critiqu%C3%A9-par-l-assembl%C3%A9e-nationale",
+        "date": "Wed, 23 Dec 2026 12:57:57 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Enquête de RFI : de la radioactivité près de mines de cobalt en RDC",
+        "resume": "C’est un métal que nous utilisons dans les batteries de nos smartphones : le cobalt. La République Démocratique du Congo en est le premier producteur mondial. Mais dans le sous-sol du pays, il côtoie ",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-enqu%C3%AAte-de-rfi-de-la-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc",
+        "date": "Wed, 23 Dec 2026 12:35:22 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Kiev frappée par la Russie juste avant la trêve de Noël",
+        "resume": "Au cours de la nuit de mardi à mercredi, la Russie a tiré plusieurs vagues de missiles sur l'Ukraine, faisant au moins deux morts à Kiev et provoquant d'importantes coupures de courant. Cette attaque ",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-frapp%C3%A9e-par-la-russie-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+        "date": "Wed, 23 Dec 2026 12:31:10 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 7.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/3jDPLGpt7rHqiObTWCejedi9bgw.jpg"
+      },
+      {
+        "titre": "I Play Rocky",
+        "date_sortie": "2026-12-23",
+        "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylve",
+        "note": 8.078,
+        "affiche": "https://image.tmdb.org/t/p/w300/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg"
+      },
+      {
+        "titre": "Le Chat Chapeauté",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public,",
+        "note": 6.987,
+        "affiche": "https://image.tmdb.org/t/p/w300/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"
+      },
+      {
+        "titre": "Paper Tiger",
+        "date_sortie": "2026-11-25",
+        "synopsis": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et",
+        "note": 7.086,
+        "affiche": "https://image.tmdb.org/t/p/w300/iceyq180BysRLlB8s1rf8r5wqin.jpg"
+      }
+    ],
+    "albums": [
+      {
+        "titre": "The Ballad of General Jupiter",
+        "artiste": "Anton Roolaart",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "Shine Bright Like a Demon",
+        "artiste": "Antivote",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "An Unfolding of Miracles",
+        "artiste": "Nick Fletcher",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "The Flower Girl",
+        "artiste": "Jude Kerr",
+        "date_sortie": "2026-12-18"
+      },
+      {
+        "titre": "ack Brymer Rediscovered: Brahms, Schubert, Schumann, Hurlstone & Stanford",
+        "artiste": "Jack Brymer",
+        "date_sortie": "2026"
+      },
+      {
+        "titre": "News Flash!",
+        "artiste": "Desperate Electric",
+        "date_sortie": "2026"
+      }
+    ],
+    "evenements": [
+      {
+        "titre": "Apéro des randonneurs — Angers",
+        "date_debut": "2026-12-25T18:00:00+00:00",
+        "lieu": "Centre-ville de Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2026-12-27T09:00:00+00:00",
+        "lieu": "Départ du parcours « Tour du centre d'Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Visio Opportunités du moment - Angers Capucins",
+        "date_debut": "2026-12-29T13:00:00+00:00",
+        "lieu": "Agence ANGERS CAPUCINS",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Pause-café",
+        "date_debut": "2026-12-23",
+        "lieu": "RIG Malville",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "LA GUERRE DES EMEUS",
+        "date_debut": "2026-12-23",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "MERLIN, les nouvelles aventures",
+        "date_debut": "2026-12-23",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-23",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « Les âmes écloses », Edi Dubien",
+        "date_debut": "2026-12-23",
+        "lieu": "Passage Sainte-Croix",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "news": [
       {
@@ -2313,153 +2506,6 @@
         "titre": "Le Noël des commerçants",
         "date_debut": "2026-12-10",
         "lieu": "Nantes (Centre ville)",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
-        "resume": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
-        "lien": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 09 Dec 2026 19:31:27 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-        "resume": "Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.",
-        "lien": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 09 Dec 2026 20:58:23 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
-        "resume": "Julien, un homme de 25 ans a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 09 Dec 2026 20:54:01 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
-        "resume": "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude ",
-        "lien": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 09 Dec 2026 19:16:42 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Creux bleutés, champ magnétique, glaces aux pôles... Les mystères de Mercure bientôt révélés par la sonde BepiColombo",
-        "resume": "Après un lancement en 2018, la mission des agences spatiales européenne et japonaise arrive enfin dans les environs de la première planète du système solaire.",
-        "lien": "https://www.franceinfo.fr/sciences/astronomie/creux-bleutes-champ-magnetique-glaces-aux-poles-les-mysteres-de-mercure-bientot-reveles-par-la-sonde-bepicolombo_8321295.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 09 Dec 2026 16:26:45 +0100"
-      }
-    ],
-    "films": [
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 7.833,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 0.0,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.638,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "Scene",
-        "date_sortie": "2026-11-06",
-        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
-        "note": 7.757,
-        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 0.0,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Wildwood : La prophétie de la forêt",
-        "date_sortie": "2026-12-09",
-        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
-        "note": 8.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T14:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Au coeur des archives photographiques",
-        "date_debut": "2026-12-09T18:00:00+00:00",
-        "lieu": "Archives départementales de Maine-et-Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BPREA à distance",
-        "date_debut": "2026-12-10T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Webinaire - Présentation du BP REA à distance",
-        "date_debut": "2026-12-10T11:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "WEBINAIRE - Pourquoi un client achèterait-il vos vins ? Construire une marque qui fait la différence",
-        "date_debut": "2026-12-11T09:00:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-12-09",
-        "lieu": "Place de la Monnaie",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition « 200 photographies pour 200 ans d'histoire »",
-        "date_debut": "2026-12-09",
-        "lieu": "Archives Départementales de Loire-Atlantique",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Noël au Château – Grandir comme la rivière",
-        "date_debut": "2026-12-09",
-        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Pause-café",
-        "date_debut": "2026-12-09",
-        "lieu": "RIG Malville",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Festival ExtrAnimation 2026",
-        "date_debut": "2026-12-09",
-        "lieu": "Nantes et communes de la métropole",
         "ville": "Nantes"
       }
     ]
