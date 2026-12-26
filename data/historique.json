@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-26",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+        "resume": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a ét",
+        "lien": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 26 Dec 2026 13:13:07 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+        "resume": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain.",
+        "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 26 Dec 2026 12:52:13 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+        "resume": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 26 Dec 2026 12:10:01 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
+        "resume": "La justice considère notamment que ce site utilise des indicateurs subjectifs, et présente les étrangers résidant en France \"d'une manière extrêmement négative\". L'administrateur dénonce un jugement d",
+        "lien": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 26 Dec 2026 12:51:55 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin",
+        "resume": "Partie il y a plus d'un mois de Marseille, la \"marche pour le vivre ensemble\" lancée après l'attentat raciste dans les Yvelines, se termine dimanche à Trappes.",
+        "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 26 Dec 2026 11:03:31 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+        "resume": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Le",
+        "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+        "date": "Sat, 26 Dec 2026 11:07:21 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+        "resume": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de ",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+        "date": "Sat, 26 Dec 2026 10:53:35 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+        "resume": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+        "date": "Sat, 26 Dec 2026 10:36:46 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.591,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "note": 7.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "King",
+        "date_sortie": "2026-12-25",
+        "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+        "note": 6.607,
+        "affiche": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      {
+        "titre": "Hunger Games : Lever de soleil sur la moisson",
+        "date_sortie": "2026-11-18",
+        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
+        "note": 7.6,
+        "affiche": "https://image.tmdb.org/t/p/w300/3jDPLGpt7rHqiObTWCejedi9bgw.jpg"
+      },
+      {
+        "titre": "Jumanji : Bienvenue dans notre Monde",
+        "date_sortie": "2026-12-23",
+        "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé ",
+        "note": 7.638,
+        "affiche": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"
+      },
+      {
+        "titre": "Le Chat Chapeauté",
+        "date_sortie": "2026-12-09",
+        "synopsis": "Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînant, eux et le public,",
+        "note": 6.983,
+        "affiche": "https://image.tmdb.org/t/p/w300/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2026-12-27T09:00:00+00:00",
+        "lieu": "Départ du parcours « Tour du centre d'Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Visio Opportunités du moment - Angers Capucins",
+        "date_debut": "2026-12-29T13:00:00+00:00",
+        "lieu": "Agence ANGERS CAPUCINS",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Préparer Wine Paris avec ChatGPT : gagnez plusieurs jours de travail",
+        "date_debut": "2027-01-08T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "EDOUARD DELOIGNON",
+        "date_debut": "2027-01-09T19:00:00+00:00",
+        "lieu": "Centre des Congrès - Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-26",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Animation enfants – Ça sent bon ici !",
+        "date_debut": "2026-12-26",
+        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "La fabrique des dieux (8/11 ans)",
+        "date_debut": "2026-12-26",
+        "lieu": "Musée d'arts de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « Les âmes écloses », Edi Dubien",
+        "date_debut": "2026-12-26",
+        "lieu": "Passage Sainte-Croix",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Grandir comme la rivière",
+        "date_debut": "2026-12-26",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "news": [
       {
@@ -2301,205 +2469,6 @@
         "titre": "LE PORTEUR D'HISTOIRE",
         "date_debut": "2026-12-13",
         "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
-        "resume": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs d",
-        "lien": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 12 Dec 2026 16:43:40 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-        "resume": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-        "lien": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 12 Dec 2026 20:52:45 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-        "resume": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-        "lien": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 12 Dec 2026 19:54:21 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-        "resume": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB.",
-        "lien": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 12 Dec 2026 20:49:38 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
-        "resume": "Les images de l’incendie de la mairie de Limoges en marge des manifestations du 17 octobre avaient provoqué un choc. Un incendie criminel avait gravement endommagé l’édifice. Depuis, des travaux d’urg",
-        "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 12 Dec 2026 20:37:17 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
-        "resume": "Le guide suprême iranien, l'ayatollah Mojtaba Khamenei, qui n'est pas apparu en public depuis son accession au pouvoir et ne s'exprime que via des messages écrits diffusés à la télévision d'État, a dé",
-        "lien": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite",
-        "date": "Sat, 12 Dec 2026 21:18:00 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle",
-        "resume": "Se soigner sans s'endetter, sans vendre ses biens et sans renoncer à nourrir sa famille : un droit encore inaccessible à des millions d'Africains.\n\nEn cette Journée internationale de la couverture san",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
-        "date": "Sat, 12 Dec 2026 21:08:50 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
-        "resume": "Une équipe d'explorateurs parcourt actuellement 3 400 kilomètres sans utiliser de combustibles fossiles pour se déplacer.",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-        "date": "Sat, 12 Dec 2026 17:33:01 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 7.2,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 7.75,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.6,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "Scene",
-        "date_sortie": "2026-11-06",
-        "synopsis": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
-        "note": 7.619,
-        "affiche": "https://image.tmdb.org/t/p/w300/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 5.1,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Comment braquer une banque",
-        "date_sortie": "2026-11-10",
-        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
-        "note": 6.4,
-        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Electric Fantasy",
-        "artiste": "Pierre Schott",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Thunk",
-        "artiste": "Jim Moginie",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Аудионаркотики. Часть 2",
-        "artiste": "Еперный театор",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Through Lines",
-        "artiste": "Skye Peterson",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Det Karolinska Arvet",
-        "artiste": "Karolinerna",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "THE LAST RAVE - LE CHABADA - FULLBLAST",
-        "date_debut": "2026-12-12T20:30:00+00:00",
-        "lieu": "Le Chabada",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-15T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
-        "date_debut": "2026-12-17T17:30:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Dernier appel - Les aventures de Gaspard et Gustave",
-        "date_debut": "2026-12-17T18:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-18T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "La Roue de la Thune",
-        "date_debut": "2026-12-12",
-        "lieu": "Mystère Comedy Club",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-12-12",
-        "lieu": "Maison du don",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Vivement qu'on meure",
-        "date_debut": "2026-12-12",
-        "lieu": "Théâtre du Cyclope",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
-        "date_debut": "2026-12-12",
-        "lieu": "Place du Commerce et Place Royale",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Petit Marché de l'Art #34",
-        "date_debut": "2026-12-12",
-        "lieu": "Galerie le Rayon Vert",
         "ville": "Nantes"
       }
     ]
