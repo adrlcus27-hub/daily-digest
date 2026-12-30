@@ -1,5 +1,167 @@
 [
   {
+    "date": "2026-12-30",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
+        "resume": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos pa",
+        "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 30 Dec 2026 13:44:44 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+        "resume": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 30 Dec 2026 10:10:58 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
+        "resume": "Lié au gang de La Brise de mer, le Bastiais, tué mardi, était mis en cause dans une dizaine d'affaires criminelles. Il comptait de nombreuses condamnations pour des vols à main armée, des évasions et ",
+        "lien": "https://www.franceinfo.fr/faits-divers/qui-etait-joseph-menconi-visage-du-grand-banditisme-corse-assassine-a-cannes_8349569.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 30 Dec 2026 12:03:46 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Alain Jérôme, figure emblématique de l'émission mythique \"Les Dossiers de l'Ecran\", est mort à 90 ans",
+        "resume": "Le journaliste avait animé \"Les Dossiers de l'Écran\", de ses débuts sur l'ORTF en 1967, à sa dernière sur Antenne 2 en 1991.",
+        "lien": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 30 Dec 2026 14:31:11 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
+        "resume": "Le souverain pontife, de nationalité américaine, a également appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
+        "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+        "date": "Wed, 30 Dec 2026 11:18:33 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ?",
+        "resume": "Les frappes américaines sur Cuba ravivent les tensions entre Washington et La Havane, sur fond de blocus économique imposé à l'île depuis plus de soixante ans. Alors que la crise économique et les pén",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-cubains-sont-ils-toujours-fid%C3%A8les-aux-castro",
+        "date": "Wed, 30 Dec 2026 13:21:01 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
+        "resume": "🇳🇦 À Windhoek, une fondation opère gratuitement des enfants nés avec une fente labio-palatine. En Namibie, cette malformation peut encore les exposer au rejet. Ces soins les aident ainsi à grandir san",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
+        "date": "Wed, 30 Dec 2026 13:20:46 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Ukraine : la bataille souterraine, nouveau visage du front",
+        "resume": "En Ukraine, les combats ne se jouent pas seulement dans les tranchées. Sous terre, tunnels et abris sont devenus des positions stratégiques pour les soldats ukrainiens.",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
+        "date": "Wed, 30 Dec 2026 12:47:04 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre. Hanté par des visi",
+        "note": 7.405,
+        "affiche": "https://image.tmdb.org/t/p/w300/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg"
+      },
+      {
+        "titre": "Jumanji : Bienvenue dans notre Monde",
+        "date_sortie": "2026-12-23",
+        "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé ",
+        "note": 6.908,
+        "affiche": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"
+      },
+      {
+        "titre": "King",
+        "date_sortie": "2026-12-25",
+        "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+        "note": 5.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      {
+        "titre": "Werwulf : la bête maudite",
+        "date_sortie": "2027-01-06",
+        "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destru",
+        "note": 7.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg"
+      },
+      {
+        "titre": "Mon beau-père, ma belle-fille et moi",
+        "date_sortie": "2026-11-26",
+        "synopsis": "L’anxiété de Greg Furniker explose lorsqu’il apprend que son fils compte épouser sa nouvelle petite amie, Olivia. Toute la famille l’accueille, même le beau-père de Greg, Jack. Mais lorsque Greg, soupçonneux, tente de dé",
+        "note": 6.838,
+        "affiche": "https://image.tmdb.org/t/p/w300/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Préparer Wine Paris avec ChatGPT : gagnez plusieurs jours de travail",
+        "date_debut": "2027-01-08T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "EDOUARD DELOIGNON",
+        "date_debut": "2027-01-09T19:00:00+00:00",
+        "lieu": "Centre des Congrès - Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Symphonie de feu",
+        "date_debut": "2027-01-10T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2026-12-30",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Petit Marché de l'Art #34",
+        "date_debut": "2026-12-30",
+        "lieu": "Galerie le Rayon Vert",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Walter Bibi & ses ami.e.s",
+        "date_debut": "2026-12-30",
+        "lieu": "Médiathèque Charles-Gautier-Hermeland",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Les vitrines de Noël",
+        "date_debut": "2026-12-30",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Roller Party",
+        "date_debut": "2026-12-30",
+        "lieu": "ESCALL",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "news": [
       {
@@ -2260,174 +2422,6 @@
         "titre": "Le Voyage en Hiver 2026 – Noël place du Bouffay",
         "date_debut": "2026-12-17",
         "lieu": "Place du Bouffay",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-        "resume": "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"sca",
-        "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 16 Dec 2026 17:17:28 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
-        "resume": "Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky.",
-        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 16 Dec 2026 17:22:24 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
-        "resume": "Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 16 Dec 2026 16:32:00 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "L'Union européenne et l'Inde signent un accord commercial \"historique\" établissant une zone de libre-échange reliant deux milliards d'habitants",
-        "resume": "Cet accord de libre-échange \"marque le début d'un âge d'or dans nos relations\", a salué le Premier ministre indien, Narendra Modi, à Bruxelles.",
-        "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-et-l-inde-signent-un-accord-commercial-historique-etablissant-une-zone-de-libre-echange-reliant-deux-milliards-d-habitants_8332182.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 16 Dec 2026 17:24:25 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Le ministère de l'Education nationale prépare un décret pour modifier le cadre des conseils de discipline, trois mois après le début de la mobilisation lycéenne",
-        "resume": "Ce projet de décret prévoit d'accorder plus de pouvoir aux représentants du ministère à l'échelon départemental, un texte vivement critiqué par plusieurs syndicats du secteur.",
-        "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-ministere-de-l-education-nationale-prepare-un-decret-pour-modifier-le-cadre-des-conseils-de-discipline-trois-mois-apres-le-debut-de-la-mobilisation-lyceenne_8332098.html#xtor=RSS-3-[lestitres]",
-        "date": "Wed, 16 Dec 2026 16:53:24 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Au Brésil, cette minuscule pieuvre prend les déchets plastiques pour maison",
-        "resume": "Au Brésil, des pieuvres naines élisent domicile dans des bouteilles en plastique. À cause de la pollution marine, les coquilles naturelles dans lesquelles elles se logent habituellement se font rares.",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-au-br%C3%A9sil-cette-minuscule-pieuvre-prend-les-d%C3%A9chets-plastiques-pour-maison",
-        "date": "Wed, 16 Dec 2026 16:20:20 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
-        "resume": "Israël a annoncé, mercredi, la mort de deux Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélie",
-        "lien": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
-        "date": "Wed, 16 Dec 2026 16:20:05 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Timothée Chalamet en tyran et Zendaya en rebelle trahie dans le troisième et ultime volet de \"Dune\"",
-        "resume": "Pour cette dernière émission cinéma de l’année, Nina Masson et Thomas Baurez reviennent sur quatre films qui témoignent de toute la vitalité du septième art. À commencer par le troisième et ultime vol",
-        "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261216-timoth%C3%A9e-chalamet-en-tyran-et-zendaya-en-rebelle-trahie-dans-le-troisi%C3%A8me-et-ultime-volet-de-dune",
-        "date": "Wed, 16 Dec 2026 16:04:26 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 7.01,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 6.832,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.597,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 6.9,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Wildwood : La prophétie de la forêt",
-        "date_sortie": "2026-12-09",
-        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
-        "note": 8.281,
-        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
-      },
-      {
-        "titre": "Comment braquer une banque",
-        "date_sortie": "2026-11-10",
-        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
-        "note": 6.705,
-        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
-        "date_debut": "2026-12-17T17:30:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Dernier appel - Les aventures de Gaspard et Gustave",
-        "date_debut": "2026-12-17T18:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-18T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Musiques de ballets",
-        "date_debut": "2026-12-18T19:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
-        "date_debut": "2026-12-19T08:30:00+00:00",
-        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "LA GUERRE DES EMEUS",
-        "date_debut": "2026-12-16",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Animation enfants – Ça sent bon ici !",
-        "date_debut": "2026-12-16",
-        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Petit Marché de l'Art #34",
-        "date_debut": "2026-12-16",
-        "lieu": "Galerie le Rayon Vert",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Votez pour le nom de la future place du marché de Bellevue !",
-        "date_debut": "2026-12-16",
-        "lieu": "Quartier Grand-Bellevue",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-12-16",
-        "lieu": "Place de la Monnaie",
         "ville": "Nantes"
       }
     ]
