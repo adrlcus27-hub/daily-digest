@@ -1,5 +1,167 @@
 [
   {
+    "date": "2026-12-31",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+        "resume": "La Russie avait déjà accusé ce matin l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
+        "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 31 Dec 2026 14:46:07 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
+        "resume": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
+        "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 31 Dec 2026 12:57:48 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
+        "resume": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, acco",
+        "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 31 Dec 2026 10:41:32 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
+        "resume": "Le président de la République Emmanuel Macron doit présenter ses vœux de fin d'année au soir du réveillon du Nouvel An 2027. Ce seront les derniers après deux quinquennats et l'occasion pour lui de dé",
+        "lien": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 31 Dec 2026 11:09:10 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
+        "resume": "Les îles Kiribati ont été le premier pays à passer à la nouvelle année. Elles ont été suivies par la Nouvelle-Zélande et les Fidji.",
+        "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
+        "date": "Thu, 31 Dec 2026 13:58:46 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "La Finul au Liban (1978-2026) : près de cinquante ans de maintien de la paix controversé",
+        "resume": "Le mandat de la Force intérimaire des Nations unies au Liban (Finul) s'achève ce 31 décembre. Établie en 1978 par le Conseil de sécurité pour obtenir un retrait des troupes israéliennes du sud du Liba",
+        "lien": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu",
+        "date": "Thu, 31 Dec 2026 13:52:11 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
+        "resume": "Le cessez-le-feu négocié sous l'égide des États-Unis entre l'Ukraine et la Russie à l'occasion de Nouvel An semble globalement respecté jeudi, un rare répit pour la population au lendemain d'échanges ",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
+        "date": "Thu, 31 Dec 2026 13:24:57 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
+        "resume": "Un mystérieux \"virus du chameau\" se propagerait en Chine, selon des publications vues des millions de fois. En réalité, trois cas de Mers, un virus connu depuis 2012, ont été confirmés, dont un mortel",
+        "lien": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+        "date": "Thu, 31 Dec 2026 12:47:26 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre. Hanté par des visi",
+        "note": 7.411,
+        "affiche": "https://image.tmdb.org/t/p/w300/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg"
+      },
+      {
+        "titre": "Jumanji : Bienvenue dans notre Monde",
+        "date_sortie": "2026-12-23",
+        "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé ",
+        "note": 7.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"
+      },
+      {
+        "titre": "King",
+        "date_sortie": "2026-12-25",
+        "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+        "note": 5.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      {
+        "titre": "Werwulf : la bête maudite",
+        "date_sortie": "2027-01-06",
+        "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destru",
+        "note": 7.638,
+        "affiche": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg"
+      },
+      {
+        "titre": "Mon beau-père, ma belle-fille et moi",
+        "date_sortie": "2026-11-26",
+        "synopsis": "L’anxiété de Greg Furniker explose lorsqu’il apprend que son fils compte épouser sa nouvelle petite amie, Olivia. Toute la famille l’accueille, même le beau-père de Greg, Jack. Mais lorsque Greg, soupçonneux, tente de dé",
+        "note": 6.765,
+        "affiche": "https://image.tmdb.org/t/p/w300/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Préparer Wine Paris avec ChatGPT : gagnez plusieurs jours de travail",
+        "date_debut": "2027-01-08T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "EDOUARD DELOIGNON",
+        "date_debut": "2027-01-09T19:00:00+00:00",
+        "lieu": "Centre des Congrès - Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Symphonie de feu",
+        "date_debut": "2027-01-10T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Exposition Libellules",
+        "date_debut": "2026-12-31",
+        "lieu": "Château de La Gobinière",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Exposition « Les âmes écloses », Edi Dubien",
+        "date_debut": "2026-12-31",
+        "lieu": "Passage Sainte-Croix",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Spectacle « Effervescence » – Revue La Cloche",
+        "date_debut": "2026-12-31",
+        "lieu": "Salle Sémaphore Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Maboul de Noël 2026",
+        "date_debut": "2026-12-31",
+        "lieu": "Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le MiMu",
+        "date_debut": "2026-12-31",
+        "lieu": "Médiathèque Lisa Bresner",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "news": [
       {
@@ -2223,205 +2385,6 @@
         "titre": "Charles-Henry - Infréquentable",
         "date_debut": "2026-12-18",
         "lieu": "La Compagnie du Café-Théâtre",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce l'\"offense insupportable\" de Jean-Marie Le Pen sur \"le point de détail\"",
-        "resume": "La famille de Ginette Kolinka a assisté à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 17 Dec 2026 12:54:29 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
-        "resume": "Les visites dans les collèges et lycées de la passeuse de mémoire, rescapée d'Auschwitz, ont durablement marqué les esprits. Certains professeurs qui l'ont accueillie évoquent la précision et l'object",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 17 Dec 2026 10:10:31 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Ce projet avec Steven Spielberg a libéré quelque chose en elle\" : le jour où Ginette Kolinka a témoigné pour la première fois de l'horreur de la Shoah",
-        "resume": "Après un demi-siècle de silence, la survivante du camp d'extermination nazi d'Auschwitz-Birkenau avait fini par accepter de raconter son histoire face à une caméra, dans le cadre d'un projet documenta",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ce-projet-avec-steven-spielberg-a-libere-quelque-chose-en-elle-le-jour-ou-ginette-kolinka-a-temoigne-pour-la-premiere-fois-de-l-horreur-de-la-shoah_8328744.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 17 Dec 2026 06:06:11 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
-        "resume": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent l'importance",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 17 Dec 2026 09:14:31 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Indécent\", \"indigne\" : à l'hommage national à Ginette Kolinka, la classe politique outrée par la présence d'élus du Rassemblement national",
-        "resume": "La présence d'élus du Rassemblement national à l'hommage national rendu à Ginette Kolinka aux Invalides, indigne de nombreux élus de la classe politique.",
-        "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html#xtor=RSS-3-[lestitres]",
-        "date": "Thu, 17 Dec 2026 11:52:43 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Hommage à Ginette Kolinka : \"Nous portons cette dette de vérité\", déclare Emmanuel Macron",
-        "resume": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans. Le président Emmanuel Macron a pr",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261217-hommage-%C3%A0-ginette-kolinka-nous-portons-cette-dette-de-v%C3%A9rit%C3%A9-d%C3%A9clare-emmanuel-macron",
-        "date": "Thu, 17 Dec 2026 11:55:34 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
-        "resume": "🇸🇳 Au Sénégal, plusieurs centaines de salariés des Jeux olympiques de la jeunesse réclament leurs indemnités impayées. Ils ont lancé une pétition en ligne qui a déjà recueilli plus de 1 600 signatures",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
-        "date": "Thu, 17 Dec 2026 11:14:27 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
-        "resume": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau décédée à 101 ans. L'un de ses petits-fils a expliqué qu'il ne",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
-        "date": "Thu, 17 Dec 2026 10:40:00 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 6.918,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 7.072,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.6,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 6.769,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Comment braquer une banque",
-        "date_sortie": "2026-11-10",
-        "synopsis": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante e",
-        "note": 6.733,
-        "affiche": "https://image.tmdb.org/t/p/w300/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"
-      },
-      {
-        "titre": "Wildwood : La prophétie de la forêt",
-        "date_sortie": "2026-12-09",
-        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
-        "note": 8.288,
-        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
-      }
-    ],
-    "albums": [
-      {
-        "titre": "The Ballad of General Jupiter",
-        "artiste": "Anton Roolaart",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "DuratIIIon",
-        "artiste": "TC75",
-        "date_sortie": "2026-12-11"
-      },
-      {
-        "titre": "Make It To Forever",
-        "artiste": "Scott McCloud",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Taxi 604",
-        "artiste": "Poolidor",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "M.A. FORTY / FORWARD [T]",
-        "artiste": "新井正人",
-        "date_sortie": "2026"
-      },
-      {
-        "titre": "Cyclebreaker",
-        "artiste": "Lunik",
-        "date_sortie": "2026"
-      }
-    ],
-    "evenements": [
-      {
-        "titre": "Adopter la bonne posture : on n'achète pas tous les jours une ferme !",
-        "date_debut": "2026-12-17T17:30:00+00:00",
-        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Dernier appel - Les aventures de Gaspard et Gustave",
-        "date_debut": "2026-12-17T18:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-18T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Musiques de ballets",
-        "date_debut": "2026-12-18T19:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
-        "date_debut": "2026-12-19T08:30:00+00:00",
-        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Noël au Château – Les vitrines de Noël",
-        "date_debut": "2026-12-17",
-        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Ánima, une ode à la Femme",
-        "date_debut": "2026-12-17",
-        "lieu": "TNT - Terrain Neutre Théâtre",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "LE PORTEUR D'HISTOIRE",
-        "date_debut": "2026-12-17",
-        "lieu": "Théâtre 100 Noms",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Village de Noël au Hangar 24",
-        "date_debut": "2026-12-17",
-        "lieu": "Hangar 24",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Noël place du Bouffay",
-        "date_debut": "2026-12-17",
-        "lieu": "Place du Bouffay",
         "ville": "Nantes"
       }
     ]
