@@ -1,5 +1,167 @@
 [
   {
+    "date": "2027-01-01",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+        "resume": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+        "lien": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 01 Jan 2027 14:09:31 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+        "resume": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
+        "lien": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 01 Jan 2027 14:56:47 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+        "resume": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+        "lien": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 01 Jan 2027 07:04:13 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
+        "resume": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
+        "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 01 Jan 2027 13:40:06 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Explosion lors d'un feu de joie pour le Nouvel An dans l'Oise : \"Aucune piste n'est écartée\" après un \"effet blast\"",
+        "resume": "Selon les premiers éléments de l'enquête, ce \"feu de joie\", au milieu de plusieurs bâtiments, \"a ravagé toutes les fenêtres des trois immeubles autour du City Stade\". Le bilan est d'au moins 36 blessé",
+        "lien": "https://www.franceinfo.fr/faits-divers/explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise-aucune-piste-n-est-ecartee-apres-un-effet-blast_8352422.html#xtor=RSS-3-[lestitres]",
+        "date": "Fri, 01 Jan 2027 13:48:42 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+        "resume": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians e",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
+        "date": "Fri, 01 Jan 2027 13:54:47 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+        "resume": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une pre",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+        "date": "Fri, 01 Jan 2027 13:27:18 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+        "resume": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendre",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+        "date": "Fri, 01 Jan 2027 13:24:19 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre. Hanté par des visi",
+        "note": 7.405,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Jumanji : Bienvenue dans notre Monde",
+        "date_sortie": "2026-12-23",
+        "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé ",
+        "note": 6.908,
+        "affiche": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"
+      },
+      {
+        "titre": "King",
+        "date_sortie": "2026-12-25",
+        "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+        "note": 6.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      {
+        "titre": "Werwulf : la bête maudite",
+        "date_sortie": "2027-01-06",
+        "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destru",
+        "note": 7.5,
+        "affiche": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg"
+      },
+      {
+        "titre": "Mon beau-père, ma belle-fille et moi",
+        "date_sortie": "2026-11-26",
+        "synopsis": "L’anxiété de Greg Furniker explose lorsqu’il apprend que son fils compte épouser sa nouvelle petite amie, Olivia. Toute la famille l’accueille, même le beau-père de Greg, Jack. Mais lorsque Greg, soupçonneux, tente de dé",
+        "note": 6.732,
+        "affiche": "https://image.tmdb.org/t/p/w300/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Préparer Wine Paris avec ChatGPT : gagnez plusieurs jours de travail",
+        "date_debut": "2027-01-08T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "EDOUARD DELOIGNON",
+        "date_debut": "2027-01-09T19:00:00+00:00",
+        "lieu": "Centre des Congrès - Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Symphonie de feu",
+        "date_debut": "2027-01-10T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Le MiMu",
+        "date_debut": "2027-01-01",
+        "lieu": "Médiathèque Lisa Bresner",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Le Noël des commerçants",
+        "date_debut": "2027-01-01",
+        "lieu": "Nantes (Centre ville)",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Libellules et autres insectes",
+        "date_debut": "2027-01-01",
+        "lieu": "Château de La Gobinière",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2027-01-01",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "CHERS PARENTS",
+        "date_debut": "2027-01-01",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "news": [
       {
@@ -2217,174 +2379,6 @@
         "titre": "Le Voyage en Hiver 2026 – Noël aux Nefs",
         "date_debut": "2026-12-19",
         "lieu": "Nefs / Machines de l'Ile",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Je suis là pour vous aider\" : l'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
-        "resume": "L'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi.",
-        "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 11:50:38 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
-        "resume": "L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges, à l'occasion d'une nouvelle journée de manifestation samedi.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 10:46:00 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Mort de William Sheller : six chansons inoubliables de l'orfèvre de la chanson française",
-        "resume": "Si son plus grand succès restera \"Un homme heureux\", William Sheller a écrit, composé et interprété des dizaines de chansons qui ont marqué la mémoire collective.",
-        "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 11:21:16 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Attentat de la basilique de Nice : la perpétuité réelle requise en appel contre Brahim Aouissaoui",
-        "resume": "La perpétuité réelle a été requise par l'avocate générale vendredi devant la cour d'assises spéciale de Paris, au dernier jour du procès en appel de l'attentat de la basilique Notre-Dame de Nice. L'in",
-        "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/attentat-de-la-basilique-de-nice-la-perpetuite-reelle-requise-en-appel-contre-brahim-aouissaoui_8334891.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 11:54:13 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
-        "resume": "Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée.",
-        "lien": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 11:24:15 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Mobilisation du 19 décembre : un système de sécurité massif incompris des syndicats",
-        "resume": "La coordination des gilets jaunes, des organisations de jeunesse ou encore Solidaires et la CGT Paris appellent à manifester ce samedi 19 décembre. Un dispositif de sécurité massif de 70 000 policiers",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
-        "date": "Fri, 18 Dec 2026 11:42:07 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Républicains et Démocrates réunis dans l'affaire Epstein : le Congrès annule le veto de Trump",
-        "resume": "En votant pour outrepasser le veto de Donald Trump sur la loi liée à l'affaire Epstein, le Congrès a infligé un cinglant désaveu au chef de l'État ce jeudi 17 décembre. Après le vote à 415 voix pour e",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-r%C3%A9publicains-et-d%C3%A9mocrates-r%C3%A9unis-dans-l-affaire-epstein-le-congr%C3%A8s-annule-le-veto-de-trump",
-        "date": "Fri, 18 Dec 2026 11:39:19 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Le musée d'Oli : \"je voulais rendre hommage à mes débuts, à l'ordinaire, à la famille\"",
-        "resume": "Le Grand Palais accueille \"Le Musée Imaginaire d’Oli\", conçu par l'artiste et musicien, de son vrai nom Olivio Laurentino Ordoñez, avec la complicité de Jérôme Sans. L'idée du rappeur est avant tout d",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-le-mus%C3%A9e-d-oli-je-voulais-rendre-hommage-%C3%A0-mes-d%C3%A9buts-%C3%A0-l-ordinaire-%C3%A0-la-famille",
-        "date": "Fri, 18 Dec 2026 11:34:32 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 6.8,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 7.2,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.579,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "I Play Rocky",
-        "date_sortie": "2026-12-23",
-        "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylve",
-        "note": 8.18,
-        "affiche": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"
-      },
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 6.769,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      },
-      {
-        "titre": "Wildwood : La prophétie de la forêt",
-        "date_sortie": "2026-12-09",
-        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
-        "note": 8.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-18T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Musiques de ballets",
-        "date_debut": "2026-12-18T19:00:00+00:00",
-        "lieu": "Centre de Congrès d'Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
-        "date_debut": "2026-12-19T08:30:00+00:00",
-        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando-resto — Segré-en-Anjou Bleu",
-        "date_debut": "2026-12-20T09:00:00+00:00",
-        "lieu": "Départ du parcours « Destination Angers »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-22T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Duel des Patrons",
-        "date_debut": "2026-12-18",
-        "lieu": "Mystère Comedy Club",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Maboul de Noël 2026",
-        "date_debut": "2026-12-18",
-        "lieu": "Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Don du sang — Maison du don, Nantes",
-        "date_debut": "2026-12-18",
-        "lieu": "Maison du don",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Festival Attention Deficit Disorder 2026",
-        "date_debut": "2026-12-18",
-        "lieu": "Zoo centre d'art contemporain",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Charles-Henry - Infréquentable",
-        "date_debut": "2026-12-18",
-        "lieu": "La Compagnie du Café-Théâtre",
         "ville": "Nantes"
       }
     ]
