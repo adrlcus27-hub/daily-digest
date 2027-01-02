@@ -1,5 +1,167 @@
 [
   {
+    "date": "2027-01-02",
+    "news": [
+      {
+        "source": "France Info - À la Une",
+        "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+        "resume": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué e",
+        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 02 Jan 2027 13:57:47 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Guerre au Moyen-Orient : les frappes israélo-américaines ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé",
+        "resume": "Le bilan s'est également alourdi dans en Irak où des frappes, imputées aux Etats-Unis et à Israël par la coalition majoritaire au Parlement, ont fait 42 morts et 165 blessés depuis minuit.",
+        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 02 Jan 2027 13:41:55 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+        "resume": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2",
+        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 02 Jan 2027 12:48:37 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+        "resume": "Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis.",
+        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 02 Jan 2027 12:33:09 +0100"
+      },
+      {
+        "source": "France Info - À la Une",
+        "titre": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+        "resume": "Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février.",
+        "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]",
+        "date": "Sat, 02 Jan 2027 11:01:26 +0100"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
+        "resume": "Alors que les bombardements israélo-américains se poursuivent en Iran, la riposte de Téhéran fait craindre des attaques contre les infrastructures énergétiques du golfe Persique et des perturbations d",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-aux-frappes-isra%C3%A9lo-am%C3%A9ricaines-la-population-prise-entre-deux-feux",
+        "date": "Sat, 02 Jan 2027 12:49:51 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Face à la riposte iranienne, les Israéliens entre vigilance et sentiment de sécurité",
+        "resume": "Après plusieurs alertes aériennes liées aux tirs de missiles iraniens, un calme relatif règne en Israël. Deux personnes ont été blessées à Jérusalem-Est. Comment les Israéliens réagissent-ils à la rep",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-face-%C3%A0-la-riposte-iranienne-les-isra%C3%A9liens-entre-vigilance-et-sentiment-de-s%C3%A9curit%C3%A9",
+        "date": "Sat, 02 Jan 2027 12:43:51 GMT"
+      },
+      {
+        "source": "France 24 - International",
+        "titre": "Iran : au moins 97 morts dans les frappes israélo-américaines, le site nucléaire de Natanz visé",
+        "resume": "Les bombardements israélo-américains se poursuivent en Iran, où le ministère iranien de la Santé fait état d’au moins 97 morts et 389 blessés. Le site nucléaire de Natanz figure parmi les cibles de ce",
+        "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-au-moins-97-morts-dans-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-le-site-nucl%C3%A9aire-de-natanz-vis%C3%A9",
+        "date": "Sat, 02 Jan 2027 12:40:21 GMT"
+      }
+    ],
+    "films": [
+      {
+        "titre": "Avengers : Doomsday",
+        "date_sortie": "2026-12-16",
+        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
+        "note": 6.467,
+        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
+      },
+      {
+        "titre": "Dune : Troisième partie",
+        "date_sortie": "2026-12-16",
+        "synopsis": "L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre. Hanté par des visi",
+        "note": 7.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
+      },
+      {
+        "titre": "Jumanji : Bienvenue dans notre Monde",
+        "date_sortie": "2026-12-23",
+        "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé ",
+        "note": 6.9,
+        "affiche": "https://image.tmdb.org/t/p/w300/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"
+      },
+      {
+        "titre": "King",
+        "date_sortie": "2026-12-25",
+        "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+        "note": 6.0,
+        "affiche": "https://image.tmdb.org/t/p/w300/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
+      },
+      {
+        "titre": "Werwulf : la bête maudite",
+        "date_sortie": "2027-01-06",
+        "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destru",
+        "note": 7.4,
+        "affiche": "https://image.tmdb.org/t/p/w300/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg"
+      },
+      {
+        "titre": "Mon beau-père, ma belle-fille et moi",
+        "date_sortie": "2026-11-26",
+        "synopsis": "L’anxiété de Greg Furniker explose lorsqu’il apprend que son fils compte épouser sa nouvelle petite amie, Olivia. Toute la famille l’accueille, même le beau-père de Greg, Jack. Mais lorsque Greg, soupçonneux, tente de dé",
+        "note": 6.7,
+        "affiche": "https://image.tmdb.org/t/p/w300/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"
+      }
+    ],
+    "albums": [],
+    "evenements": [
+      {
+        "titre": "Rando-resto — Segré-en-Anjou Bleu",
+        "date_debut": "2027-01-03T09:00:00+00:00",
+        "lieu": "Départ du parcours « Autour de l'Étang Saint-Nicolas à Angers »",
+        "ville": "Angers"
+      },
+      {
+        "titre": "WEBINAIRE - Préparer Wine Paris avec ChatGPT : gagnez plusieurs jours de travail",
+        "date_debut": "2027-01-08T09:00:00+00:00",
+        "lieu": "Évènement digital - Chambre d'agriculture Pays de la Loire",
+        "ville": "Angers"
+      },
+      {
+        "titre": "EDOUARD DELOIGNON",
+        "date_debut": "2027-01-09T19:00:00+00:00",
+        "lieu": "Centre des Congrès - Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "Symphonie de feu",
+        "date_debut": "2027-01-10T16:00:00+00:00",
+        "lieu": "Centre de Congrès d'Angers",
+        "ville": "Angers"
+      },
+      {
+        "titre": "CHERS PARENTS",
+        "date_debut": "2027-01-02",
+        "lieu": "Théâtre 100 Noms",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Don du sang — Maison du don, Nantes",
+        "date_debut": "2027-01-02",
+        "lieu": "Maison du don",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Candlelight : Disney Journeys",
+        "date_debut": "2027-01-02",
+        "lieu": "Sémaphore - Espace Beaulieu",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Grandir comme la rivière",
+        "date_debut": "2027-01-02",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      },
+      {
+        "titre": "Noël au Château – Les vitrines de Noël",
+        "date_debut": "2027-01-02",
+        "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
+        "ville": "Nantes"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "news": [
       {
@@ -2211,174 +2373,6 @@
         "titre": "Noël au Château – Grandir comme la rivière",
         "date_debut": "2026-12-20",
         "lieu": "Château des Ducs de Bretagne - Musée d'Histoire de Nantes",
-        "ville": "Nantes"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "news": [
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"L'impact du 17 octobre a été majeur\" : les restaurateurs parisiens notent une baisse de la fréquentation depuis le début de la mobilisation",
-        "resume": "L'inquiétude grandit chez les professionnels de la restauration en cette nouvelle journée de mobilisation. Ils remarquent une baisse de leur chiffre d’affaires depuis le début du mouvement.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 19 Dec 2026 12:15:12 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
-        "resume": "Les appels à manifester samedi contre la vie chère dans de nombreuses villes de France se sont multipliés ces dernières semaines.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 19 Dec 2026 10:34:14 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
-        "resume": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les ",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 21:44:17 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"Ils sont en train de tuer tout le commerce\": des commerçants parisiens résignés, à l'aube d'une nouvelle journée de mobilisation",
-        "resume": "Dans le quartier de Nation, le chiffre d'affaires des commerçants a chuté au fil des manifestations successives. Dépités, ils abordent le rassemblement du 19 décembre sans illusion.",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-[lestitres]",
-        "date": "Sat, 19 Dec 2026 07:10:48 +0100"
-      },
-      {
-        "source": "France Info - À la Une",
-        "titre": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes",
-        "resume": "\"Il n'est absolument pas question que la contestation sociale soit encagée comme ça et qu'elle s'exprime dans ces conditions\", fustige Karl Ghazi, vendredi sur franceinfo. La préfecture de police a pr",
-        "lien": "https://www.franceinfo.fr/societe/manifestations/la-cgt-n-y-sera-pas-reagit-le-co-secretaire-general-du-syndicat-a-paris-a-propos-du-rassemblement-statique-organise-cours-de-vincennes_8335782.html#xtor=RSS-3-[lestitres]",
-        "date": "Fri, 18 Dec 2026 21:49:58 +0100"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Mobilisation du 19 décembre : la CGT n’appelle pas à rejoindre le cortège parisien",
-        "resume": "Alors que près de 1 500 actions sont annoncées en France pour la mobilisation du 19 décembre, la CGT affirme ne pas appeler à rejoindre le rassemblement prévu à Paris entre République et Nation. Le sy",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-la-cgt-n-appelle-pas-%C3%A0-rejoindre-le-cort%C3%A8ge-parisien",
-        "date": "Sat, 19 Dec 2026 11:18:21 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Haïti : trois militaires salvadoriens tués dans une offensive contre les gangs",
-        "resume": "En Haïti, l’armée salvadorienne poursuit ses opérations contre les gangs armés dans la commune de Carrefour, près de Port-au-Prince. Trois soldats salvadoriens ont été tués en début de semaine dans le",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-ha%C3%AFti-trois-militaires-salvadoriens-tu%C3%A9s-dans-une-offensive-contre-les-gangs",
-        "date": "Sat, 19 Dec 2026 11:14:03 GMT"
-      },
-      {
-        "source": "France 24 - International",
-        "titre": "Dans les universités françaises, les examens perturbés par les blocus",
-        "resume": "Après trois mois de mobilisation, le mouvement étudiant semble s’essouffler, mais plusieurs campus restent encore bloqués à l’approche des examens. La tenue des partiels cristallise les tensions entre",
-        "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-dans-les-universit%C3%A9s-fran%C3%A7aises-les-examens-perturb%C3%A9s-par-les-blocus",
-        "date": "Sat, 19 Dec 2026 11:12:37 GMT"
-      }
-    ],
-    "films": [
-      {
-        "titre": "Avengers : Doomsday",
-        "date_sortie": "2026-12-16",
-        "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existenti",
-        "note": 6.716,
-        "affiche": "https://image.tmdb.org/t/p/w300/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"
-      },
-      {
-        "titre": "Dune : Troisième partie",
-        "date_sortie": "2026-12-16",
-        "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
-        "note": 7.3,
-        "affiche": "https://image.tmdb.org/t/p/w300/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"
-      },
-      {
-        "titre": "Hunger Games : Lever de soleil sur la moisson",
-        "date_sortie": "2026-11-18",
-        "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois p",
-        "note": 7.576,
-        "affiche": "https://image.tmdb.org/t/p/w300/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"
-      },
-      {
-        "titre": "I Play Rocky",
-        "date_sortie": "2026-12-23",
-        "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylve",
-        "note": 8.118,
-        "affiche": "https://image.tmdb.org/t/p/w300/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"
-      },
-      {
-        "titre": "Wildwood : La prophétie de la forêt",
-        "date_sortie": "2026-12-09",
-        "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme un",
-        "note": 8.258,
-        "affiche": "https://image.tmdb.org/t/p/w300/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"
-      },
-      {
-        "titre": "2 Aile Arasında",
-        "date_sortie": "2026-12-03",
-        "synopsis": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
-        "note": 6.786,
-        "affiche": "https://image.tmdb.org/t/p/w300/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"
-      }
-    ],
-    "albums": [],
-    "evenements": [
-      {
-        "titre": "Rando célibataires — Du Parc Balzac au Jardin du Mail",
-        "date_debut": "2026-12-19T08:30:00+00:00",
-        "lieu": "Départ du parcours « Du Parc Balzac au Jardin du Mail »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando-resto — Segré-en-Anjou Bleu",
-        "date_debut": "2026-12-20T09:00:00+00:00",
-        "lieu": "Départ du parcours « Destination Angers »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-22T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Apéro des randonneurs — Angers",
-        "date_debut": "2026-12-25T18:00:00+00:00",
-        "lieu": "Centre-ville de Angers",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Rando-resto — Segré-en-Anjou Bleu",
-        "date_debut": "2026-12-27T09:00:00+00:00",
-        "lieu": "Départ du parcours « Tour du centre d'Angers »",
-        "ville": "Angers"
-      },
-      {
-        "titre": "Exposition Le Muséum au fil du temps",
-        "date_debut": "2026-12-19",
-        "lieu": "Place de la Monnaie",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Animation enfants – Ça sent bon ici !",
-        "date_debut": "2026-12-19",
-        "lieu": "Château des ducs de bretagne - musée d'histoire de Nantes",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Marché de Noël de Nantes",
-        "date_debut": "2026-12-19",
-        "lieu": "Place du Commerce et Place Royale",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Noël des commerçants",
-        "date_debut": "2026-12-19",
-        "lieu": "Nantes (Centre ville)",
-        "ville": "Nantes"
-      },
-      {
-        "titre": "Le Voyage en Hiver 2026 – Noël aux Nefs",
-        "date_debut": "2026-12-19",
-        "lieu": "Nefs / Machines de l'Ile",
         "ville": "Nantes"
       }
     ]
